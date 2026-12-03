@@ -4,11 +4,410 @@
   "home_page_url": "https://www.bankier.pl/gielda/wiadomosci/",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/bhandlowy-zaklada-ok-18-proc-roe-w-29-chce-nadal-wyplacac-min-75-proc-zysku-na-dywidende-strategia-9239493.html",
+      "url": "https://www.bankier.pl/wiadomosc/bhandlowy-zaklada-ok-18-proc-roe-w-29-chce-nadal-wyplacac-min-75-proc-zysku-na-dywidende-strategia-9239493.html",
+      "title": "Bank Handlowy ogłasza strategię na lata 2027-2029. Stawia na obronność i energetykę",
+      "content_html": "",
+      "date_published": "2026-12-03T19:10:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/lpp-stawia-na-wzrost-organiczny-nie-mysli-o-przejeciach-9239492.html",
+      "url": "https://www.bankier.pl/wiadomosc/lpp-stawia-na-wzrost-organiczny-nie-mysli-o-przejeciach-9239492.html",
+      "title": "LPP stawia na wzrost organiczny, nie myśli o przejęciach",
+      "content_html": "",
+      "date_published": "2026-12-03T19:10:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/equnico-chce-osiagnac-pozycje-generalnego-wykonawcy-na-polskim-rynku-infrastruktury-elektroenergetycznej-9239498.html",
+      "url": "https://www.bankier.pl/wiadomosc/equnico-chce-osiagnac-pozycje-generalnego-wykonawcy-na-polskim-rynku-infrastruktury-elektroenergetycznej-9239498.html",
+      "title": "Equnico chce osiągnąć pozycję generalnego wykonawcy na polskim rynku infrastruktury elektroenergetycznej",
+      "content_html": "",
+      "date_published": "2026-12-03T18:35:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/po-sesji-18-xii-wig20-bez-zmian-w-mwig40-comp-i-digital-network-zastapia-amrest-i-asseco-see-gpw-benchmark-9239475.html",
+      "url": "https://www.bankier.pl/wiadomosc/po-sesji-18-xii-wig20-bez-zmian-w-mwig40-comp-i-digital-network-zastapia-amrest-i-asseco-see-gpw-benchmark-9239475.html",
+      "title": "GPW ogłasza rewizję indeksów. Nowe spółki w sWIG80 i zmiana wag w WIG20",
+      "content_html": "",
+      "date_published": "2026-12-03T18:20:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/lpp-spodziewa-sie-w-202728-r-ok-31-315-mld-zl-przychodow-i-55-56-proc-marzy-brutto-na-sprzedazy-9239443.html",
+      "url": "https://www.bankier.pl/wiadomosc/lpp-spodziewa-sie-w-202728-r-ok-31-315-mld-zl-przychodow-i-55-56-proc-marzy-brutto-na-sprzedazy-9239443.html",
+      "title": "LPP spodziewa się w 2027/28 r. ok. 31-31,5 mld zł przychodów i 55-56 proc. marży brutto na sprzedaży",
+      "content_html": "",
+      "date_published": "2026-12-03T17:55:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/wittchen-zaprasza-do-skladania-ofert-sprzedazy-do-1360000-akcji-spolki-w-cenie-11-zlszt-9239468.html",
+      "url": "https://www.bankier.pl/wiadomosc/wittchen-zaprasza-do-skladania-ofert-sprzedazy-do-1360000-akcji-spolki-w-cenie-11-zlszt-9239468.html",
+      "title": "Wittchen zaprasza do składania ofert sprzedaży do 1.360.000 akcji spółki, w cenie 11 zł/szt.",
+      "content_html": "",
+      "date_published": "2026-12-03T17:55:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/lpp-spodziewa-sie-w-2027-r-ok-31-315-mld-zl-przychodow-i-55-56-proc-marzy-brutto-na-sprzedazy-opis2-9239466.html",
+      "url": "https://www.bankier.pl/wiadomosc/lpp-spodziewa-sie-w-2027-r-ok-31-315-mld-zl-przychodow-i-55-56-proc-marzy-brutto-na-sprzedazy-opis2-9239466.html",
+      "title": "LPP spodziewa się w 2027 r. ok. 31-31,5 mld zł przychodów i 55-56 proc. marży brutto na sprzedaży (opis2)",
+      "content_html": "",
+      "date_published": "2026-12-03T17:50:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/kruk-chce-wyemitowac-obligacje-do-450-mln-zl-oraz-wykonac-przedterminowy-wykup-obligacji-serii-al4-9239464.html",
+      "url": "https://www.bankier.pl/wiadomosc/kruk-chce-wyemitowac-obligacje-do-450-mln-zl-oraz-wykonac-przedterminowy-wykup-obligacji-serii-al4-9239464.html",
+      "title": "Kruk chce wyemitować obligacje do 450 mln zł oraz wykonać przedterminowy wykup obligacji serii AL4",
+      "content_html": "",
+      "date_published": "2026-12-03T17:45:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/argumenol-kupi-akcje-ze-pak-zgloszone-w-wezwaniu-mimo-braku-umowy-o-wspolpracy-ze-spolka-9239460.html",
+      "url": "https://www.bankier.pl/wiadomosc/argumenol-kupi-akcje-ze-pak-zgloszone-w-wezwaniu-mimo-braku-umowy-o-wspolpracy-ze-spolka-9239460.html",
+      "title": "Argumenol kupi akcje ZE PAK zgłoszone w wezwaniu mimo braku umowy o współpracy ze spółką",
+      "content_html": "",
+      "date_published": "2026-12-03T17:35:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/lpp-spodziewa-sie-w-2027-r-ok-31-315-mld-zl-przychodow-i-55-56-proc-marzy-brutto-na-sprzedazy-opis-9239467.html",
+      "url": "https://www.bankier.pl/wiadomosc/lpp-spodziewa-sie-w-2027-r-ok-31-315-mld-zl-przychodow-i-55-56-proc-marzy-brutto-na-sprzedazy-opis-9239467.html",
+      "title": "LPP spodziewa się w 2027 r. ok. 31-31,5 mld zł przychodów i 55-56 proc. marży brutto na sprzedaży (opis)",
+      "content_html": "",
+      "date_published": "2026-12-03T17:30:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/przychody-grupy-lpp-w-okresie-1-xi-1-xii-wzrosly-o-24-proc-rdr-9239449.html",
+      "url": "https://www.bankier.pl/wiadomosc/przychody-grupy-lpp-w-okresie-1-xi-1-xii-wzrosly-o-24-proc-rdr-9239449.html",
+      "title": "Przychody grupy LPP w okresie 1 XI-1 XII wzrosły o 24 proc. rdr",
+      "content_html": "",
+      "date_published": "2026-12-03T17:20:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/lpp-fashion-posts-pln-226-bln-ebitda-in-q3-vs-approx-pln-2-bln-expected-by-market-9239447.html",
+      "url": "https://www.bankier.pl/wiadomosc/lpp-fashion-posts-pln-226-bln-ebitda-in-q3-vs-approx-pln-2-bln-expected-by-market-9239447.html",
+      "title": "LPP fashion posts PLN 2.26 bln EBITDA in Q3 vs approx. PLN 2 bln expected by market",
+      "content_html": "",
+      "date_published": "2026-12-03T17:20:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/erste-group-kupi-wszystkie-akcje-zgloszone-w-wezwaniu-na-erste-bank-polska-mimo-niespelnienia-jednego-z-warunkow-9239430.html",
+      "url": "https://www.bankier.pl/wiadomosc/erste-group-kupi-wszystkie-akcje-zgloszone-w-wezwaniu-na-erste-bank-polska-mimo-niespelnienia-jednego-z-warunkow-9239430.html",
+      "title": "Erste Group kupi wszystkie akcje zgłoszone w wezwaniu na Erste Bank Polska mimo niespełnienia jednego z warunków",
+      "content_html": "",
+      "date_published": "2026-12-03T16:35:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/komunikat-w-sprawie-nieziszczenia-sie-warunku-zastrzezonego-w-wezwaniu-do-zapisywania-sie-na-sprzedaz-akcji-erste-bank-polska-sa-oraz-decyzji-o-nabyciu-akcji-pomimo-nieziszczenia-sie-tego-warunku-9239423.html",
+      "url": "https://www.bankier.pl/wiadomosc/komunikat-w-sprawie-nieziszczenia-sie-warunku-zastrzezonego-w-wezwaniu-do-zapisywania-sie-na-sprzedaz-akcji-erste-bank-polska-sa-oraz-decyzji-o-nabyciu-akcji-pomimo-nieziszczenia-sie-tego-warunku-9239423.html",
+      "title": "Komunikat w sprawie nieziszczenia się warunku zastrzeżonego w wezwaniu do zapisywania się na sprzedaż akcji ERSTE BANK POLSKA S.A. oraz decyzji o nabyciu akcji pomimo nieziszczenia się tego warunku",
+      "content_html": "",
+      "date_published": "2026-12-03T16:20:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/cognor-notuje-rekordowy-portfel-zamowien-liczy-na-dalsze-wzrosty-min-z-obronnosci-wywiad-9239424.html",
+      "url": "https://www.bankier.pl/wiadomosc/cognor-notuje-rekordowy-portfel-zamowien-liczy-na-dalsze-wzrosty-min-z-obronnosci-wywiad-9239424.html",
+      "title": "Cognor notuje rekordowy portfel zamówień, liczy na dalsze wzrosty m.in. z obronności",
+      "content_html": "",
+      "date_published": "2026-12-03T16:20:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/delko-wyplaci-035-zl-dywidendy-na-akcje-oraz-065-zl-nadzwyczajnej-dywidendy-9239417.html",
+      "url": "https://www.bankier.pl/wiadomosc/delko-wyplaci-035-zl-dywidendy-na-akcje-oraz-065-zl-nadzwyczajnej-dywidendy-9239417.html",
+      "title": "Delko wypłaci 0,35 zł dywidendy na akcję oraz 0,65 zł nadzwyczajnej dywidendy",
+      "content_html": "",
+      "date_published": "2026-12-03T16:05:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/bogdanka-zawarla-z-enea-wytwarzanie-i-enea-ep-aneksy-do-umow-na-dostawe-wegla-9239410.html",
+      "url": "https://www.bankier.pl/wiadomosc/bogdanka-zawarla-z-enea-wytwarzanie-i-enea-ep-aneksy-do-umow-na-dostawe-wegla-9239410.html",
+      "title": "Bogdanka zawarła z Enea Wytwarzanie i Enea EP aneksy do umów na dostawę węgla",
+      "content_html": "",
+      "date_published": "2026-12-03T15:55:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/Bogdanka-zawarla-z-Enea-Wytwarzanie-i-Enea-EP-aneksy-do-umow-na-dostawe-wegla-9239642.html",
+      "url": "https://www.bankier.pl/wiadomosc/Bogdanka-zawarla-z-Enea-Wytwarzanie-i-Enea-EP-aneksy-do-umow-na-dostawe-wegla-9239642.html",
+      "title": "Bogdanka zawarła z Enea Wytwarzanie i Enea EP aneksy do umów na dostawę węgla LW Bogdanka zawarła aneksy do wieloletnich umów na dostawy węgla energetycznego z Enea Wytwarzanie i Enea Elektrownia Połaniec i ustaliła warunki wolumenowo-cenowe na okres od 1 grudnia 2026 r. do 31 grudnia 2027 r. - podała spółka w komunikacie.",
+      "content_html": "",
+      "date_published": "2026-12-03T15:54:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/geoff-keighley-zacheca-fanow-wiedzmina-do-ogladania-gali-the-game-awards-9239405.html",
+      "url": "https://www.bankier.pl/wiadomosc/geoff-keighley-zacheca-fanow-wiedzmina-do-ogladania-gali-the-game-awards-9239405.html",
+      "title": "Geoff Keighley zachęca fanów Wiedźmina do oglądania gali The Game Awards",
+      "content_html": "",
+      "date_published": "2026-12-03T15:40:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/Geoff-Keighley-zacheca-fanow-Wiedzmina-do-ogladania-gali-The-Game-Awards-9239623.html",
+      "url": "https://www.bankier.pl/wiadomosc/Geoff-Keighley-zacheca-fanow-Wiedzmina-do-ogladania-gali-The-Game-Awards-9239623.html",
+      "title": "Geoff Keighley zachęca fanów Wiedźmina do oglądania gali The Game Awards Geoff Keighley, producent, organizator i prowadzący The Games Awards na platformie X zachęca fanów Wiedźmina do oglądania gali The Game Awards.",
+      "content_html": "",
+      "date_published": "2026-12-03T15:36:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/komisja-europejska-uderza-w-mete-miliony-falszywych-reklam-w-mediach-spolecznosciowych-9239398.html",
+      "url": "https://www.bankier.pl/wiadomosc/komisja-europejska-uderza-w-mete-miliony-falszywych-reklam-w-mediach-spolecznosciowych-9239398.html",
+      "title": "Komisja Europejska uderza w Metę. Miliony fałszywych reklam w mediach społecznościowych Komisja Europejska poinformowała w czwartek, że koncern Meta mógł naruszyć unijny akt o usługach cyfrowych (DSA), nie chroniąc użytkowników Facebooka i Instagrama przed oszukańczymi reklamami. Firmie grozi kara w wysokości do 6 proc. rocznych obrotów. O ukaranie Mety zabiegała również Polska.",
+      "content_html": "",
+      "date_published": "2026-12-03T15:20:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/Polenergia-chce-pozyskac-do-ok-800-mln-euro-z-emisji-akcji-w-latach-2027-2030-9239598.html",
+      "url": "https://www.bankier.pl/wiadomosc/Polenergia-chce-pozyskac-do-ok-800-mln-euro-z-emisji-akcji-w-latach-2027-2030-9239598.html",
+      "title": "Polenergia chce pozyskać do ok. 800 mln euro z emisji akcji w latach 2027-2030 Zarząd Polenergii chce uzyskać upoważnienie na emisję do 57.914.184 nowych akcji w ramach kapitału docelowego, a upoważnienie ma obowiązywać przez trzy lata - podała spółka w komunikacie. W latach 2027-2030 Polenergia chce pozyskać do ok. 800 mln euro, głównie na portfel farm wiatrowych w Rumunii. Decyzję w tej sprawie podejmie NWZ.",
+      "content_html": "",
+      "date_published": "2026-12-03T15:16:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/polenergia-chce-pozyskac-do-ok-800-mln-euro-z-emisji-akcji-w-latach-2027-2030-9239393.html",
+      "url": "https://www.bankier.pl/wiadomosc/polenergia-chce-pozyskac-do-ok-800-mln-euro-z-emisji-akcji-w-latach-2027-2030-9239393.html",
+      "title": "Polenergia chce pozyskać do ok. 800 mln euro z emisji akcji w latach 2027-2030",
+      "content_html": "",
+      "date_published": "2026-12-03T15:15:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/dadelo-utworzylo-spolke-zalezna-w-czechach-zaklada-rozpoczecie-dzialalnosci-w-27-9239389.html",
+      "url": "https://www.bankier.pl/wiadomosc/dadelo-utworzylo-spolke-zalezna-w-czechach-zaklada-rozpoczecie-dzialalnosci-w-27-9239389.html",
+      "title": "Dadelo utworzyło spółkę zależną w Czechach; zakłada rozpoczęcie działalności w '27",
+      "content_html": "",
+      "date_published": "2026-12-03T15:05:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/premier-tusk-liczy-na-porozumienie-z-czechami-ws-podatku-m-in-na-orlen-9239390.html",
+      "url": "https://www.bankier.pl/wiadomosc/premier-tusk-liczy-na-porozumienie-z-czechami-ws-podatku-m-in-na-orlen-9239390.html",
+      "title": "Tusk chce bilateralnego porozumienia z Czechami ws. podatku dla Orlenu",
+      "content_html": "",
+      "date_published": "2026-12-03T15:05:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/Premier-Tusk-liczy-na-porozumienie-z-Czechami-ws-podatku-m-in-na-Orlen-9239582.html",
+      "url": "https://www.bankier.pl/wiadomosc/Premier-Tusk-liczy-na-porozumienie-z-Czechami-ws-podatku-m-in-na-Orlen-9239582.html",
+      "title": "Premier Tusk liczy na porozumienie z Czechami ws. podatku m. in. na Orlen Premier Donald Tusk liczy na porozumienie z Czechami ws. specjalnego podatku dla sektora naftowego w tym kraju, który miałby dotknąć Grupę Orlen Unipetrol.",
+      "content_html": "",
+      "date_published": "2026-12-03T15:02:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/Dadelo-utworzylo-spolke-zalezna-w-Czechach-zaklada-rozpoczecie-dzialalnosci-w-27-9239581.html",
+      "url": "https://www.bankier.pl/wiadomosc/Dadelo-utworzylo-spolke-zalezna-w-Czechach-zaklada-rozpoczecie-dzialalnosci-w-27-9239581.html",
+      "title": "Dadelo utworzyło spółkę zależną w Czechach; zakłada rozpoczęcie działalności w '27 Dadelo utworzyło zagraniczną spółkę zależną w Czechach - Dadelo s.r.o. - podała spółka w komunikacie. Spółka została wpisana do czeskiego rejestru handlowego prowadzonego przez Sąd Krajowy w Ostrawie 2 grudnia, a rozpoczęcie działalności ma nastąpić w 2027 roku.",
+      "content_html": "",
+      "date_published": "2026-12-03T15:02:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/gaming-factory-pracuje-nad-nowym-tytulem-ph4ntom-driver-chce-przyciagnac-nowych-graczy-9239345.html",
+      "url": "https://www.bankier.pl/wiadomosc/gaming-factory-pracuje-nad-nowym-tytulem-ph4ntom-driver-chce-przyciagnac-nowych-graczy-9239345.html",
+      "title": "Gaming Factory pracuje nad nowym tytułem \"Ph4ntom Driver\"; chce przyciągnąć nowych graczy",
+      "content_html": "",
+      "date_published": "2026-12-03T13:00:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/feerum-stawia-na-wzrost-za-granica-portfel-zamowien-wynosi-126-mln-zl-9239336.html",
+      "url": "https://www.bankier.pl/wiadomosc/feerum-stawia-na-wzrost-za-granica-portfel-zamowien-wynosi-126-mln-zl-9239336.html",
+      "title": "Feerum stawia na wzrost za granicą. Portfel zamówień wynosi 126 mln zł",
+      "content_html": "",
+      "date_published": "2026-12-03T12:35:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/allegro-uruchomilo-w-piotrkowie-trybunalskim-nowy-hub-przeladunkowy-9239321.html",
+      "url": "https://www.bankier.pl/wiadomosc/allegro-uruchomilo-w-piotrkowie-trybunalskim-nowy-hub-przeladunkowy-9239321.html",
+      "title": "Nowe centrum logistyczne. Allegro obsłuży do miliona paczek na dobę",
+      "content_html": "",
+      "date_published": "2026-12-03T11:50:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/creotech-quantum-ma-porozumienie-o-wspolpracy-z-merqury-cybersecurity-9239315.html",
+      "url": "https://www.bankier.pl/wiadomosc/creotech-quantum-ma-porozumienie-o-wspolpracy-z-merqury-cybersecurity-9239315.html",
+      "title": "Creotech Quantum ma porozumienie o współpracy z Merqury Cybersecurity",
+      "content_html": "",
+      "date_published": "2026-12-03T11:20:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/trigon-dm-podwyzszyl-cene-docelowa-akcji-ailleron-do-232-zl-9239314.html",
+      "url": "https://www.bankier.pl/wiadomosc/trigon-dm-podwyzszyl-cene-docelowa-akcji-ailleron-do-232-zl-9239314.html",
+      "title": "Trigon DM podwyższył cenę docelową akcji Ailleron do 23,2 zł",
+      "content_html": "",
+      "date_published": "2026-12-03T11:10:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/Erste-Group-obnizyl-wycene-dla-akcji-spolki-Noctiluca-do-81-4-zl-9239269.html",
+      "url": "https://www.bankier.pl/wiadomosc/Erste-Group-obnizyl-wycene-dla-akcji-spolki-Noctiluca-do-81-4-zl-9239269.html",
+      "title": "Erste Group obniżył wycenę dla akcji spółki Noctiluca do 81,4 zł Analitycy Erste Group w raporcie 2 grudnia obniżyli rekomendację do \"trzymaj\" z \"kupuj\" dla spółki Noctiluca, jednocześnie obniżając cenę docelową akcji do 81,4 zł z 147,3 zł wcześniej.",
+      "content_html": "",
+      "date_published": "2026-12-03T08:40:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/Grodno-szacuje-przychody-w-listopadzie-26-na-128-7-mln-zl-wzrost-o-33-proc-rdr-9239263.html",
+      "url": "https://www.bankier.pl/wiadomosc/Grodno-szacuje-przychody-w-listopadzie-26-na-128-7-mln-zl-wzrost-o-33-proc-rdr-9239263.html",
+      "title": "Grodno szacuje przychody w listopadzie '26 na 128,7 mln zł; wzrost o 33 proc. rdr Grupa Grodno szacuje, że miała w listopadzie 2026 roku 128,7 mln zł przychodów ze sprzedaży, w porównaniu do 96,8 mln zł przychodów rok wcześniej, co oznacza wzrost o 33 proc. rdr - podała spółka w komunikacie.",
+      "content_html": "",
+      "date_published": "2026-12-03T08:28:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/Mozliwy-dalszy-wzrost-cen-gazu-w-przypadku-kolejnej-fali-ochlodzenia-Unimot-opinia-9239255.html",
+      "url": "https://www.bankier.pl/wiadomosc/Mozliwy-dalszy-wzrost-cen-gazu-w-przypadku-kolejnej-fali-ochlodzenia-Unimot-opinia-9239255.html",
+      "title": "Możliwy dalszy wzrost cen gazu w przypadku kolejnej fali ochłodzenia - Unimot (opinia) Ceny gazu ziemnego na światowych rynkach mogą dalej rosnąć w przypadku kolejnej fali ochłodzenia w grudniu - ocenia Magdalena Płaczek z Unimot Energia i Gaz.",
+      "content_html": "",
+      "date_published": "2026-12-03T08:02:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/Srednia-wazona-cena-kontraktu-na-dostawy-w-27-na-rynku-gazu-spadla-w-XI-mdm-o-3-69-proc-TGE-9239242.html",
+      "url": "https://www.bankier.pl/wiadomosc/Srednia-wazona-cena-kontraktu-na-dostawy-w-27-na-rynku-gazu-spadla-w-XI-mdm-o-3-69-proc-TGE-9239242.html",
+      "title": "Średnia ważona cena kontraktu na dostawy w '27 na rynku gazu spadła w XI mdm o 3,69 proc. - TGE Średnia ważona cena kontraktu terminowego na rynku gazu BASE_Y-27 wyniosła w listopadzie 318,48 zł/MWh, czyli o 3,69 proc. mniej mdm - poinformowała TGE na stronie.",
+      "content_html": "",
+      "date_published": "2026-12-03T07:36:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/pko-tfi-odnotowalo-w-listopadzie-naplyw-aktywow-netto-na-poziomie-07-mld-zl-9239224.html",
+      "url": "https://www.bankier.pl/wiadomosc/pko-tfi-odnotowalo-w-listopadzie-naplyw-aktywow-netto-na-poziomie-07-mld-zl-9239224.html",
+      "title": "PKO TFI odnotowało w listopadzie napływ aktywów netto na poziomie 0,7 mld zł",
+      "content_html": "",
+      "date_published": "2026-12-03T07:35:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/Srednia-cena-kontraktu-na-dostawy-energii-na-TGE-w-XI-wzrosla-do-1-098-2-zl-MWh-9239240.html",
+      "url": "https://www.bankier.pl/wiadomosc/Srednia-cena-kontraktu-na-dostawy-energii-na-TGE-w-XI-wzrosla-do-1-098-2-zl-MWh-9239240.html",
+      "title": "Średnia cena kontraktu na dostawy energii na TGE w XI wzrosła do 1 098,2 zł/MWh Średnia ważona cena BASE na rynku dnia następnego wzrosła w listopadzie do 1 098,20 zł/MWh z 751,71 zł/MWh miesiąc wcześniej - poinformowała TGE na stronie internetowej.",
+      "content_html": "",
+      "date_published": "2026-12-03T07:34:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/PKO-TFI-odnotowalo-w-listopadzie-naplyw-aktywow-netto-na-poziomie-0-7-mld-zl-9239239.html",
+      "url": "https://www.bankier.pl/wiadomosc/PKO-TFI-odnotowalo-w-listopadzie-naplyw-aktywow-netto-na-poziomie-0-7-mld-zl-9239239.html",
+      "title": "PKO TFI odnotowało w listopadzie napływ aktywów netto na poziomie 0,7 mld zł PKO TFI odnotowało w listopadzie napływ aktywów netto na poziomie 0,7 mld zł - poinformowało PKO BP w komunikacie prasowym.",
+      "content_html": "",
+      "date_published": "2026-12-03T07:32:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/nowa-danine-gazowa-bedzie-placic-jedynie-orlen-wojnarowski-aktl-9239150.html",
+      "url": "https://www.bankier.pl/wiadomosc/nowa-danine-gazowa-bedzie-placic-jedynie-orlen-wojnarowski-aktl-9239150.html",
+      "title": "6,2 mld zł na zamrożenie cen gazu. Całą daninę zapłaci Orlen",
+      "content_html": "",
+      "date_published": "2026-12-03T07:00:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/orlen-zidentyfikowal-nowe-zasoby-gazu-i-kondensatu-na-norweskim-szelfie-kontynentalnym-9239161.html",
+      "url": "https://www.bankier.pl/wiadomosc/orlen-zidentyfikowal-nowe-zasoby-gazu-i-kondensatu-na-norweskim-szelfie-kontynentalnym-9239161.html",
+      "title": "Orlen odkrył nowe złoże gazu na Morzu Północnym. Nawet 44 mln baryłek",
+      "content_html": "",
+      "date_published": "2026-12-03T07:00:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/na-wall-street-przewaga-spadkow-ale-dji-kontynuowal-wzrostowa-serie-9239174.html",
+      "url": "https://www.bankier.pl/wiadomosc/na-wall-street-przewaga-spadkow-ale-dji-kontynuowal-wzrostowa-serie-9239174.html",
+      "title": "Na Wall Street przewaga spadków, ale DJI kontynuował wzrostową serię Środowa sesja na Wall Street zakończyła się przewagą spadków wśród głównych indeksów, ale Dow Jones kontynuował wzrosty, notując najdłuższą serię zwyżkowych dni od maja 2025 roku. Inwestorzy czekają na przyszłotygodniowe posiedzenie Fed i analizują najnowsze dane makro z amerykańskiej gospodarki.",
+      "content_html": "",
+      "date_published": "2026-12-03T06:00:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/uprawomocnilo-sie-postanowienie-sadu-o-zatwierdzeniu-ukladu-z-wierzycielami-ga-polyolefins-9239175.html",
+      "url": "https://www.bankier.pl/wiadomosc/uprawomocnilo-sie-postanowienie-sadu-o-zatwierdzeniu-ukladu-z-wierzycielami-ga-polyolefins-9239175.html",
+      "title": "Wielkie odciążenie bilansu Grupy Azoty. Przejęcie Polimerów Police przez Orlen na ostatniej prostej",
+      "content_html": "",
+      "date_published": "2026-12-02T22:30:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/pepco-group-zakonczylo-pierwszy-etap-nowego-programu-skupu-akcji-9239165.html",
+      "url": "https://www.bankier.pl/wiadomosc/pepco-group-zakonczylo-pierwszy-etap-nowego-programu-skupu-akcji-9239165.html",
+      "title": "Pepco Group zakończyło pierwszy etap nowego programu skupu akcji",
+      "content_html": "",
+      "date_published": "2026-12-02T20:44:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/erbud-podpisal-umowe-na-budowe-budynku-zamieszkania-zbiorowego-we-wroclawiu-za-1079-mln-zl-9239162.html",
+      "url": "https://www.bankier.pl/wiadomosc/erbud-podpisal-umowe-na-budowe-budynku-zamieszkania-zbiorowego-we-wroclawiu-za-1079-mln-zl-9239162.html",
+      "title": "Erbud podpisał umowę na budowę budynku zamieszkania zbiorowego we Wrocławiu za 107,9 mln zł",
+      "content_html": "",
+      "date_published": "2026-12-02T20:43:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/bm-mbanku-podtrzymuje-kupuj-dla-auto-partner-obniza-cene-docelowa-do-33-zl-9239163.html",
+      "url": "https://www.bankier.pl/wiadomosc/bm-mbanku-podtrzymuje-kupuj-dla-auto-partner-obniza-cene-docelowa-do-33-zl-9239163.html",
+      "title": "BM mBanku podtrzymuje \"kupuj\" dla Auto Partner, obniża cenę docelową do 33 zł",
+      "content_html": "",
+      "date_published": "2026-12-02T20:43:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/tauron-zaklada-wzrost-ebitda-do-powyzej-13-mld-zl-w-35-chce-wyplacac-dywidende-opis2-9239154.html",
+      "url": "https://www.bankier.pl/wiadomosc/tauron-zaklada-wzrost-ebitda-do-powyzej-13-mld-zl-w-35-chce-wyplacac-dywidende-opis2-9239154.html",
+      "title": "Tauron zakłada wzrost EBITDA do powyżej 13 mld zł w '35, chce wypłacać dywidendę",
+      "content_html": "",
+      "date_published": "2026-12-02T20:42:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/tauron-chce-podjac-decyzje-inwestycyjna-ws-smr-po-2030-r-pierwsza-lokalizacja-w-blachowni-9239146.html",
+      "url": "https://www.bankier.pl/wiadomosc/tauron-chce-podjac-decyzje-inwestycyjna-ws-smr-po-2030-r-pierwsza-lokalizacja-w-blachowni-9239146.html",
+      "title": "Tauron chce podjąć decyzję inwestycyjną ws. SMR po 2030 r., pierwsza lokalizacja w Blachowni",
+      "content_html": "",
+      "date_published": "2026-12-02T20:41:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/obroty-akcjami-na-gpw-w-listopadzie-wzrosly-o-686-proc-rdr-do-598-mld-zl-9239152.html",
+      "url": "https://www.bankier.pl/wiadomosc/obroty-akcjami-na-gpw-w-listopadzie-wzrosly-o-686-proc-rdr-do-598-mld-zl-9239152.html",
+      "title": "Obroty akcjami na GPW w listopadzie wzrosły o 68,6 proc. rdr do 59,8 mld zł",
+      "content_html": "",
+      "date_published": "2026-12-02T20:41:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/grupa-comarch-sfinalizowala-zakup-100-proc-udzialow-czeskiej-spolki-cross-network-intelligence-9239151.html",
+      "url": "https://www.bankier.pl/wiadomosc/grupa-comarch-sfinalizowala-zakup-100-proc-udzialow-czeskiej-spolki-cross-network-intelligence-9239151.html",
+      "title": "Grupa Comarch sfinalizowała zakup 100 proc. udziałów czeskiej spółki CROSS Network Intelligence",
+      "content_html": "",
+      "date_published": "2026-12-02T20:41:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/ovid-works-rozpoczyna-przeglad-opcji-strategicznych-9239147.html",
+      "url": "https://www.bankier.pl/wiadomosc/ovid-works-rozpoczyna-przeglad-opcji-strategicznych-9239147.html",
+      "title": "Ovid Works rozpoczyna przegląd opcji strategicznych",
+      "content_html": "",
+      "date_published": "2026-12-02T20:41:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/scope-fluidics-chce-rozszerzyc-siec-dystrybutorow-panel-uni-fast-pro-gn-wejdzie-do-sprzedazy-w-27-9239144.html",
+      "url": "https://www.bankier.pl/wiadomosc/scope-fluidics-chce-rozszerzyc-siec-dystrybutorow-panel-uni-fast-pro-gn-wejdzie-do-sprzedazy-w-27-9239144.html",
+      "title": "Scope Fluidics chce rozszerzyć sieć dystrybutorów; panel UNI FAST Pro GN wejdzie do sprzedaży w '27",
+      "content_html": "",
+      "date_published": "2026-12-02T20:41:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/vidis-chce-wyplacic-lacznie-16-mln-zl-dywidendy-9239140.html",
+      "url": "https://www.bankier.pl/wiadomosc/vidis-chce-wyplacic-lacznie-16-mln-zl-dywidendy-9239140.html",
+      "title": "Vidis chce wypłacić łącznie 1,6 mln zł dywidendy",
+      "content_html": "",
+      "date_published": "2026-12-02T20:40:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/cavatina-holding-planuje-emisje-obligacji-serii-p2026c-9239138.html",
+      "url": "https://www.bankier.pl/wiadomosc/cavatina-holding-planuje-emisje-obligacji-serii-p2026c-9239138.html",
+      "title": "Cavatina Holding planuje emisję obligacji serii P2026C",
+      "content_html": "",
+      "date_published": "2026-12-02T20:40:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/Bank-Pekao-zakonczyl-budowe-ksiegi-popytu-na-obligacje-AT1-o-wartosci-500-mln-zl-9239112.html",
+      "url": "https://www.bankier.pl/wiadomosc/Bank-Pekao-zakonczyl-budowe-ksiegi-popytu-na-obligacje-AT1-o-wartosci-500-mln-zl-9239112.html",
+      "title": "Bank Pekao zakończył budowę księgi popytu na obligacje AT1 o wartości 500 mln zł Zarząd Banku Pekao zakończył proces budowania księgi popytu dla obligacji Additional Tier I (AT1) serii ATP1 o łącznej wartości nominalnej 500 mln zł, które mają spełniać warunki zakwalifikowania jako instrumenty dodatkowe w Tier 1 - podał bank w komunikacie.",
+      "content_html": "",
+      "date_published": "2026-12-02T19:00:00+01:00"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/Prezes-BNP-Paribas-BP-zrezygnowal-z-ubiegania-sie-o-wybor-do-zarzadu-banku-nastepnej-kadencji-9239055.html",
       "url": "https://www.bankier.pl/wiadomosc/Prezes-BNP-Paribas-BP-zrezygnowal-z-ubiegania-sie-o-wybor-do-zarzadu-banku-nastepnej-kadencji-9239055.html",
       "title": "Koniec pewnej epoki w polskiej bankowości. Przemysław Gdański żegna się BNP Paribas Prezes BNP Paribas Bank Polska, Przemysław Gdański, zrezygnował z ubiegania się o wybór do składu zarządu banku następnej kadencji, która rozpocznie się z dniem odbycia walnego zgromadzenia zatwierdzającego sprawozdanie finansowe za 2026 rok - podał bank w komunikacie.",
       "content_html": "",
       "date_published": "2026-12-02T18:07:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/oki-ike-czy-ikze-trzy-ulgi-podatkowe-trzy-rozne-zasady-9239176.html",
+      "url": "https://www.bankier.pl/wiadomosc/oki-ike-czy-ikze-trzy-ulgi-podatkowe-trzy-rozne-zasady-9239176.html",
+      "title": "OKI, IKE czy IKZE? Trzy ulgi podatkowe, trzy różne zasady Od stycznia 2027 roku otrzymamy nowe opakowanie prawne dla naszych inwestycji, pozwalające na legalne uniknięcie podatku Belki. Ale nic za darmo! W zamian bierzemy na siebie podatek od wartości aktywów. Warto zatem sprawdzić, czy nie wpadniemy z deszczu pod rynnę.",
+      "content_html": "",
+      "date_published": "2026-12-02T18:06:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/kupilem-pierwszego-bitcoina-tak-skasowala-mnie-gielda-za-wygode-jednego-klikniecia-9239178.html",
+      "url": "https://www.bankier.pl/wiadomosc/kupilem-pierwszego-bitcoina-tak-skasowala-mnie-gielda-za-wygode-jednego-klikniecia-9239178.html",
+      "title": "Kupiłem pierwszego bitcoina. Tak skasowała mnie giełda za wygodę jednego kliknięcia Tydzień temu wypisałem siedem powodów, dla których nie warto dziś kupować bitcoina, ale zapowiedziałem też, że czas przejść od teorii do praktyki. Słowa dotrzymałem - założyłem konto na giełdzie i zamieniłem drobną kwotę na ułamek bitcoina. Zderzenie haseł o “tanich finansach bez pośredników” z tabelą opłat przyniosło jednak kilka całkiem kosztown wniosków.",
+      "content_html": "",
+      "date_published": "2026-12-02T18:00:00+01:00"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/Cavatina-Holding-planuje-emisje-obligacji-serii-P2026C-9239071.html",
@@ -268,321 +667,6 @@
       "title": "Software Mansion złożył do KNF prospekt dotyczący dopuszczenia akcji do obrotu na GPW Software Mansion złożył do KNF wniosek o zatwierdzenie prospektu emisyjnego sporządzanego w związku z ubieganiem się o dopuszczenie do obrotu na rynku regulowanym prowadzonym przez GPW w Warszawie 2.394.819 akcji Software Mansion o wartości nominalnej 0,10 zł każda akcja - podała spółka w komunikacie.",
       "content_html": "",
       "date_published": "2026-12-01T20:10:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Koniec-aukcji-offshore-opartych-wylacznie-na-cenie-Rzad-szykuje-surowe-wymogi-9238351.html",
-      "url": "https://www.bankier.pl/wiadomosc/Koniec-aukcji-offshore-opartych-wylacznie-na-cenie-Rzad-szykuje-surowe-wymogi-9238351.html",
-      "title": "Koniec aukcji offshore opartych wyłącznie na cenie. Rząd szykuje surowe wymogi Rząd chce przyjąć w I kw. 2027 r. kryteria pozacenowe dla przyszłych aukcji dla offshore'u - podano w wykazie prac legislacyjnych i programowych Rady Ministrów.",
-      "content_html": "",
-      "date_published": "2026-12-01T18:57:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Phoenix-Systems-zadebiutuje-na-rynku-NewConnect-7-grudnia-9238391.html",
-      "url": "https://www.bankier.pl/wiadomosc/Phoenix-Systems-zadebiutuje-na-rynku-NewConnect-7-grudnia-9238391.html",
-      "title": "Phoenix Systems zadebiutuje na rynku NewConnect 7 grudnia Phoenix Systems, polska spółka deep tech rozwijająca autorski system operacyjny czasu rzeczywistego Phoenix-RTOS, zadebiutuje na NewConnect 7 grudnia 2026 roku - podała spółka w komunikacie prasowym.",
-      "content_html": "",
-      "date_published": "2026-12-01T18:34:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Liderzy-zyskali-35-i-40-procent-WIG20-najmocniejszy-w-Europie-9238333.html",
-      "url": "https://www.bankier.pl/wiadomosc/Liderzy-zyskali-35-i-40-procent-WIG20-najmocniejszy-w-Europie-9238333.html",
-      "title": "Liderzy zyskali 35 i 40 procent. Warszawski parkiet najmocniejszy w Europie Warszawski parkiet wszedł w grudzień mocnym uderzeniem, notując we wtorek wyraźne wzrosty po listopadowej zadyszce. Główny indeks WIG20 zyskał ponad 2 proc. i okazał się niekwestionowanym liderem wzrostów wśród najważniejszych europejskich giełd, napędzany rajdem spółek energetycznych oraz sektora bankowego.",
-      "content_html": "",
-      "date_published": "2026-12-01T17:26:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Noble-Securities-obnizylo-cene-docelowa-akcji-Tauronu-do-8-69-zl-9238354.html",
-      "url": "https://www.bankier.pl/wiadomosc/Noble-Securities-obnizylo-cene-docelowa-akcji-Tauronu-do-8-69-zl-9238354.html",
-      "title": "Noble Securities obniżyło cenę docelową akcji Tauronu do 8,69 zł Analitycy Noble Securities, w raporcie z 30 listopada, obniżyli cenę docelową w horyzoncie 12-miesięcznym akcji Tauronu do 8,69 zł z 9,37 zł wcześniej. Jednocześnie podnieśli rekomendację do \"trzymaj\" z \"redukuj\".",
-      "content_html": "",
-      "date_published": "2026-12-01T17:24:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Getin-Holding-nabyl-akcje-FaktorOne-9238330.html",
-      "url": "https://www.bankier.pl/wiadomosc/Getin-Holding-nabyl-akcje-FaktorOne-9238330.html",
-      "title": "Getin Holding nabył akcje FaktorOne Getin Holding, jako kupujący, zawarł ze spółką RB Investcom, będącą podmiotem pośrednio zależnym od Leszka Czarneckiego, jako sprzedającym, umowę sprzedaży 7.009.055 akcji spółki FaktorOne, stanowiących 65 proc. kapitału zakładowego - podał Getin Holding w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-12-01T16:44:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Wielka-transakcja-przy-Placu-Europejskim-Ghelamco-spienieza-warszawska-dzialke-za-54-4-mln-euro-9238329.html",
-      "url": "https://www.bankier.pl/wiadomosc/Wielka-transakcja-przy-Placu-Europejskim-Ghelamco-spienieza-warszawska-dzialke-za-54-4-mln-euro-9238329.html",
-      "title": "Wielka transakcja przy Placu Europejskim. Ghelamco spienięża warszawską działkę za 54,4 mln euro Spółka Ghelamco Wronia zawarła z Chopin Tower przyrzeczoną umowę sprzedaży oraz umowę przenoszącą prawa użytkowania wieczystego nieruchomości przy placu Europejskim 4 i 4A w Warszawie za 54,4 mln euro - poinformowała spółka w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-12-01T16:42:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/W-wyniku-wezwania-na-akcje-Remak-Energomontaz-zawarto-transakcje-na-1-231-646-akcji-9238282.html",
-      "url": "https://www.bankier.pl/wiadomosc/W-wyniku-wezwania-na-akcje-Remak-Energomontaz-zawarto-transakcje-na-1-231-646-akcji-9238282.html",
-      "title": "W wyniku wezwania na akcje Remak-Energomontaż zawarto transakcje na 1 231 646 akcji W wyniku wezwania na akcje Remak-Energomontaż zawarto transakcje nabycia łącznie 1 231 646 akcji spółki, po cenie 20,05 zł za jedną akcję- podało Pekao Investment Banking w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-12-01T16:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Archicom-rozpoczyna-sprzedaz-95-mieszkan-w-Lodzi-9238268.html",
-      "url": "https://www.bankier.pl/wiadomosc/Archicom-rozpoczyna-sprzedaz-95-mieszkan-w-Lodzi-9238268.html",
-      "title": "Archicom rozpoczyna sprzedaż 95 mieszkań w Łodzi Archicom rozpoczyna sprzedaż 95 mieszkań w nowym budynku na terenie łódzkiej Fuzji - podał deweloper w komunikacie prasowym.",
-      "content_html": "",
-      "date_published": "2026-12-01T15:42:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Gieldowy-pogrom-krypto-i-tankowce-na-lopatkach-W-Portfelu-Gwiazd-rzadza-profesorowie-9238226.html",
-      "url": "https://www.bankier.pl/wiadomosc/Gieldowy-pogrom-krypto-i-tankowce-na-lopatkach-W-Portfelu-Gwiazd-rzadza-profesorowie-9238226.html",
-      "title": "PORTFEL GWIAZD Giełdowy pogrom: krypto i tankowce na łopatkach. W Portfelu Gwiazd rządzą profesorowie Listopad okazał się dla uczestników projektu Bankier.pl prawdziwym torem przeszkód, na którym potknęła się niemal cała plejada Gwiazd. Poszukiwanie dna na kryptowalutach oraz gwałtowna realizacja zysków na spółkach z branży logistyki paliw to przykłady najbardziej jaskrawe, ale przecież, tracili typujący także złoto i srebro, akcje XTB, czy branżę półprzewodników. W tak wymagającym otoczeniu dodatnią stopę zwrotu w „Portfelu Gwiazd” Bankier.pl zdołały wypracować zaledwie trzy osoby. Ciekawe zmiany zaszły w rankingu generalnym przed ostatnią prostą, gdzie pierwsze dwie pozycje zajmuje dwóch profesorów.",
-      "content_html": "",
-      "date_published": "2026-12-01T15:40:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Rozszerzenie-CBAM-u-pozwoli-chronic-polskich-producentow-AGD-przed-nieuczciwym-importem-Bolesta-9238248.html",
-      "url": "https://www.bankier.pl/wiadomosc/Rozszerzenie-CBAM-u-pozwoli-chronic-polskich-producentow-AGD-przed-nieuczciwym-importem-Bolesta-9238248.html",
-      "title": "Polska jest potęgą AGD w Europie, a Bruksela właśnie dała jej tarczę. Od 2028 r. ważne zmiany w CBAM Włączenie dodatkowych produktów do unijnej opłaty granicznej CBAM poprawi konkurencyjność producentów AGD w Polsce i pozwoli chronić ich przed nieuczciwym importem - skomentował dla PAP Biznes wiceminister klimatu i środowiska Krzysztof Bolesta.",
-      "content_html": "",
-      "date_published": "2026-12-01T15:34:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/KNF-nalozyla-lacznie-1-35-mln-zl-kar-na-menedzerow-LPP-9238241.html",
-      "url": "https://www.bankier.pl/wiadomosc/KNF-nalozyla-lacznie-1-35-mln-zl-kar-na-menedzerow-LPP-9238241.html",
-      "title": "KNF nakłada 1,35 mln zł kar na menedżerów LPP. Wśród ukaranych prezes Marek Piechocki KNF nałożyła łącznie 1,35 mln zł kar na pięć osób z kadry zarządzającej LPP, w tym na prezesa Marka Piechockiego za naruszenie przez spółkę obowiązku informacyjnego dotyczącego informacji okresowych w czasie, w którym pełniły one funkcje członków zarządu – podała KNF na stronie internetowej.",
-      "content_html": "",
-      "date_published": "2026-12-01T15:18:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Sad-zasadzil-od-Jeronimo-Martins-Polska-40-8-mln-zl-na-rzecz-Polenergii-Obrot-wyrok-nieprawomocny-9238215.html",
-      "url": "https://www.bankier.pl/wiadomosc/Sad-zasadzil-od-Jeronimo-Martins-Polska-40-8-mln-zl-na-rzecz-Polenergii-Obrot-wyrok-nieprawomocny-9238215.html",
-      "title": "Polenergia wygrywa w sądzie z Jeronimo Martins Polska. Wyrok na 40,8 mln zł z odsetkami Sąd Okręgowy w Warszawie uwzględnił powództwo Polenergii Obrót przeciwko Jeronimo Martins Polska, zasądzając kwotę 40,8 mln zł wraz z odsetkami - poinformowała Polenergia w komunikacie. Wyrok jest nieprawomocny.",
-      "content_html": "",
-      "date_published": "2026-12-01T15:07:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Oferta-spolki-zaleznej-Mirbudu-o-wartosci-213-4-mln-zl-najkorzystniejsza-w-postepowaniu-GDDKiA-9238225.html",
-      "url": "https://www.bankier.pl/wiadomosc/Oferta-spolki-zaleznej-Mirbudu-o-wartosci-213-4-mln-zl-najkorzystniejsza-w-postepowaniu-GDDKiA-9238225.html",
-      "title": "Oferta spółki zależnej Mirbudu o wartości 213,4 mln zł najkorzystniejsza w postępowaniu GDDKiA Oferta spółki zależnej Mirbudu - Kobylarnii - została wybrana jako najkorzystniejsza w postępowaniu GDDKiA pn. \"Rozbudowa drogi krajowej nr 73 na odcinku Pilzno - Brzostek\" - podał Mirbud w komunikacie. Wartość oferty to 213,4 mln zł brutto. (PAP Biznes)",
-      "content_html": "",
-      "date_published": "2026-12-01T15:02:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Bank-Pekao-w-I-kw-27-udostepni-nowa-aplikacje-mobilna-9238181.html",
-      "url": "https://www.bankier.pl/wiadomosc/Bank-Pekao-w-I-kw-27-udostepni-nowa-aplikacje-mobilna-9238181.html",
-      "title": "Pekao prezentuje PeoPay27. Znamy datę startu nowej aplikacji Bank Pekao SA rozpocznie od 17 lutego 2027 r. udostępniać swoim klientom nową aplikację PeoPay27, a od 1 marca 2027 r. będzie ona dostępna dla wszystkich użytkowników na iOS i Androidzie - poinformował we wtorek bank.",
-      "content_html": "",
-      "date_published": "2026-12-01T14:32:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Fitch-nadal-obligacjom-hybrydowym-Enei-ostateczny-rating-BB-9238135.html",
-      "url": "https://www.bankier.pl/wiadomosc/Fitch-nadal-obligacjom-hybrydowym-Enei-ostateczny-rating-BB-9238135.html",
-      "title": "Fitch nadał obligacjom hybrydowym Enei ostateczny rating \"BB+\" Fitch Ratings nadał obligacjom hybrydowym Enei o wartości 2,5 mld zł ostateczny rating \"BB+\" - podała agencja w komunikacie. Papiery kwalifikują się do 50-proc. ujęcia jako kapitał własny.",
-      "content_html": "",
-      "date_published": "2026-12-01T13:32:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Massmedica-ma-umowe-z-PARP-na-dofinansowanie-projektu-URSA-MAIOR-w-wysokosci-ok-6-9-mln-zl-9238110.html",
-      "url": "https://www.bankier.pl/wiadomosc/Massmedica-ma-umowe-z-PARP-na-dofinansowanie-projektu-URSA-MAIOR-w-wysokosci-ok-6-9-mln-zl-9238110.html",
-      "title": "Massmedica ma umowę z PARP na dofinansowanie projektu URSA MAIOR w wysokości ok. 6,9 mln zł Massmedica podpisała z PARP umowę o dofinansowanie projektu \"URSA MAIOR - nowe rozwiązanie do chirurgii ortopedycznej stawu kolanowego i biodrowego wspierane technologią AI i AR\" w rekomendowanej wysokości ok. 6,9 mln zł - podała spółka w komunikacie. Całkowita wartość projektu wynosi 11,9 mln zł, a wydatki kwalifikowane 9,9 mln zł.",
-      "content_html": "",
-      "date_published": "2026-12-01T13:08:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Po-Intelu-czas-na-Nvidie-Gigant-AI-na-celowniku-administracji-Trumpa-9238056.html",
-      "url": "https://www.bankier.pl/wiadomosc/Po-Intelu-czas-na-Nvidie-Gigant-AI-na-celowniku-administracji-Trumpa-9238056.html",
-      "title": "Po Intelu czas na Nvidię? Gigant AI na celowniku administracji Trumpa Administracja Donalda Trumpa poważnie rozważa przejęcie udziałów w Nvidii, gigancie rynku układów sztucznej inteligencji – wynika z ustaleń serwisu Semafor, cytowanych przez Agencję Bloomberga. Choć temat nie został jeszcze poruszony bezpośrednio z władzami spółki, pomysł wpisuje się w szerszą strategię Białego Domu, który ponad rok temu wszedł w podobny sposób w akcjonariat Intela.",
-      "content_html": "",
-      "date_published": "2026-12-01T13:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Cloud-Technologies-w-I-kw-27-chce-zaktualizowac-strategie-podtrzymuje-plany-jednej-akwizycji-rocznie-9238098.html",
-      "url": "https://www.bankier.pl/wiadomosc/Cloud-Technologies-w-I-kw-27-chce-zaktualizowac-strategie-podtrzymuje-plany-jednej-akwizycji-rocznie-9238098.html",
-      "title": "Cloud Technologies w I kw. '27 chce zaktualizować strategię; podtrzymuje plany jednej akwizycji rocznie Cloud Technologies chce na przełomie stycznia i lutego zaktualizować strategię 2026+, w której spółka wskaże nowe cele sprzedażowe wraz z szacunkami dotyczącymi 2027 roku i oczekiwania na 2028 rok - poinformował podczas wideokonferencji prezes spółki, Piotr Prajsnar. Spółka dalej celuje w jedną akwizycję rocznie.",
-      "content_html": "",
-      "date_published": "2026-12-01T12:58:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Fabrity-optymistycznie-ocenia-perspektywy-wynikow-szuka-podmiotow-do-przejecia-9238081.html",
-      "url": "https://www.bankier.pl/wiadomosc/Fabrity-optymistycznie-ocenia-perspektywy-wynikow-szuka-podmiotow-do-przejecia-9238081.html",
-      "title": "Fabrity optymistycznie ocenia perspektywy wyników, szuka podmiotów do przejęcia Grupa Fabrity, specjalizująca się w inżynierii oprogramowania, z optymizmem patrzy na perspektywy wyników w kolejnych okresach, aktywnie poszukuje podmiotów pod akwizycje - poinformowali przedstawiciele spółki.",
-      "content_html": "",
-      "date_published": "2026-12-01T12:44:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Energetyczny-korek-odetkany-PSE-uwolnily-80-GW-mocy-przylaczeniowych-9238055.html",
-      "url": "https://www.bankier.pl/wiadomosc/Energetyczny-korek-odetkany-PSE-uwolnily-80-GW-mocy-przylaczeniowych-9238055.html",
-      "title": "Energetyczny korek odetkany? PSE uwolniły 80 GW mocy przyłączeniowych Dzięki tegorocznej reformie przyłączeń do sieci udało się uwolnić 80 GW mocy przyłączeniowych i skrócić o jedną trzecią czas rozpatrywania wniosków - poinformowały we wtorek Polskie Sieci Elektroenergetyczne. Docelowo PSE zakładają, że czas rozpatrzenia wniosku spadnie poniżej 90 dni.",
-      "content_html": "",
-      "date_published": "2026-12-01T12:34:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Play-oraz-Orange-Polska-z-dlugoterminowa-umowa-o-roamingu-bilateralnym-9238062.html",
-      "url": "https://www.bankier.pl/wiadomosc/Play-oraz-Orange-Polska-z-dlugoterminowa-umowa-o-roamingu-bilateralnym-9238062.html",
-      "title": "Play oraz Orange Polska z długoterminową umową o roamingu bilateralnym Play (P4) oraz Orange Polska podpisały długoterminową umowę o roamingu bilateralnym - podał Play w komunikacie prasowym.",
-      "content_html": "",
-      "date_published": "2026-12-01T12:22:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Niewiadow-PGM-ma-memorandum-z-Oy-Forcit-dot-wspolpracy-przemyslowej-w-Polsce-9238054.html",
-      "url": "https://www.bankier.pl/wiadomosc/Niewiadow-PGM-ma-memorandum-z-Oy-Forcit-dot-wspolpracy-przemyslowej-w-Polsce-9238054.html",
-      "title": "Niewiadów - PGM ma memorandum z Oy Forcit dot. współpracy przemysłowej w Polsce Niewiadów Polska Grupa Militarna oraz Zakłady Sprzętu Precyzyjnego Niewiadów zawarły z fińską spółką Oy Forcit Ab memorandum określające ramy negocjacji dotyczących współpracy przemysłowej w Polsce - podał Niewiadów w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-12-01T12:12:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/PolTREG-zlozyl-miedzynarodowy-wniosek-patentowy-dot-wlasnej-technologii-in-vivo-9238043.html",
-      "url": "https://www.bankier.pl/wiadomosc/PolTREG-zlozyl-miedzynarodowy-wniosek-patentowy-dot-wlasnej-technologii-in-vivo-9238043.html",
-      "title": "PolTREG złożył międzynarodowy wniosek patentowy dot. własnej technologii in vivo PolTREG złożył w Europejskim Urzędzie Patentowym międzynarodowy wniosek patentowy (PCT) dotyczący własnej technologii in vivo wykorzystującej materiał genetyczny kodujący białko CTLA-4 w leczeniu chorób autoimmunologicznych - poinformowała spółka w komunikacie prasowym.",
-      "content_html": "",
-      "date_published": "2026-12-01T12:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Trump-Media-pod-sciana-Zastawia-bitcoiny-by-splacic-dlugi-9237935.html",
-      "url": "https://www.bankier.pl/wiadomosc/Trump-Media-pod-sciana-Zastawia-bitcoiny-by-splacic-dlugi-9237935.html",
-      "title": "Wierzyciele przycisnęli firmę Trumpa. Zastawia bitcoiny i szykuje wyprzedaż Koncern medialny Donalda Trumpa zastawił bitcoiny, żeby spłacić zadłużenie zaciągnięte wcześniej, by kupić bitcoiny. Wierzyciele zażądali przedterminowego zwrotu prawie 900 mln dolarów, zmuszając Trump Media & Technology Group do sięgnięcia po nowe finansowanie dłużne, uszczuplenia rezerw gotówkowych i zapowiedzi dalszej wyprzedaży kryptowalut.",
-      "content_html": "",
-      "date_published": "2026-12-01T11:30:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Inflacja-HICP-w-strefie-euro-w-listopadzie-2026-spadla-mocniej-od-oczekiwan-9238000.html",
-      "url": "https://www.bankier.pl/wiadomosc/Inflacja-HICP-w-strefie-euro-w-listopadzie-2026-spadla-mocniej-od-oczekiwan-9238000.html",
-      "title": "Euroinflacja spadła mocniej, niż tego oczekiwano. Zaważyły nie tylko paliwa Skala listopadowego spadku inflacji konsumenckiej w strefie euro pozytywnie zaskoczyła ekonomistów. Nadal jednak inflacja HICP w eurolandzie bardzo wyraźnie przewyższa 2-procentowy cel EBC.",
-      "content_html": "",
-      "date_published": "2026-12-01T11:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Polski-przemysl-wreszcie-wyszedl-nad-kreske-PMI-najwyzej-od-20-miesiecy-9237908.html",
-      "url": "https://www.bankier.pl/wiadomosc/Polski-przemysl-wreszcie-wyszedl-nad-kreske-PMI-najwyzej-od-20-miesiecy-9237908.html",
-      "title": "NOWE DANE Polski przemysł wreszcie wyszedł nad kreskę. PMI najwyżej od 20 miesięcy Po przeszło półtora roku wreszcie zobaczyliśmy pozytywny odczyt wskaźnika PMI dla polskiego sektora wytwórczego. Listopadowy odczyt uplasował się powyżej 50 punktów i wskazał na delikatny wzrost aktywności w przemyśle.",
-      "content_html": "",
-      "date_published": "2026-12-01T10:31:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/PKO-BP-wspoluczestniczylo-w-finansowaniu-konsorcjalnym-o-wartosci-850-mln-euro-w-Rumunii-9237975.html",
-      "url": "https://www.bankier.pl/wiadomosc/PKO-BP-wspoluczestniczylo-w-finansowaniu-konsorcjalnym-o-wartosci-850-mln-euro-w-Rumunii-9237975.html",
-      "title": "PKO BP współuczestniczyło w finansowaniu konsorcjalnym o wartości 850 mln euro w Rumunii PKO BP Oddział w Rumunii współuczestniczył w międzynarodowym konsorcjum finansującym przejęcie na rynku rumuńskimn Grupy Evryo przez Premier Energy Group - poinformował bank w komunikacie prasowym. Wartość finansowania wynosi 850 mln euro.",
-      "content_html": "",
-      "date_published": "2026-12-01T10:30:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Atal-rozpoczyna-sprzedaz-inwestycji-we-Wroclawiu-na-86-mieszkan-9237951.html",
-      "url": "https://www.bankier.pl/wiadomosc/Atal-rozpoczyna-sprzedaz-inwestycji-we-Wroclawiu-na-86-mieszkan-9237951.html",
-      "title": "Atal rozpoczyna sprzedaż inwestycji we Wrocławiu na 86 mieszkań Atal rozpoczął sprzedaż nowej inwestycji mieszkaniowej we Wrocławiu przy ul. Sycowskiej, gdzie znajdzie się 86 mieszkań - poinformowała spółka w komunikacie prasowym.",
-      "content_html": "",
-      "date_published": "2026-12-01T10:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Kurs-Bumechu-spada-o-ponad-14-proc-do-5-86-zl-podczas-gdy-indeks-sWIG80-rosnie-o-0-7-proc-9237933.html",
-      "url": "https://www.bankier.pl/wiadomosc/Kurs-Bumechu-spada-o-ponad-14-proc-do-5-86-zl-podczas-gdy-indeks-sWIG80-rosnie-o-0-7-proc-9237933.html",
-      "title": "Kurs Bumechu spada o ponad 14 proc. do 5,86 zł podczas, gdy indeks sWIG80 rośnie o 0,7 proc. Kurs akcji Bumechu spada we wtorek rano o 14,1 proc. do 5,86 zł. Indeks sWIG80 rośnie o 0,7 proc.",
-      "content_html": "",
-      "date_published": "2026-12-01T09:26:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Asakura-oglosila-zaproszenie-do-skladania-ofert-sprzedazy-do-764-708-akcji-BioMaximy-9237918.html",
-      "url": "https://www.bankier.pl/wiadomosc/Asakura-oglosila-zaproszenie-do-skladania-ofert-sprzedazy-do-764-708-akcji-BioMaximy-9237918.html",
-      "title": "Asakura ogłosiła zaproszenie do składania ofert sprzedaży do 764.708 akcji BioMaximy BioMaxima otrzymała od Asakura informację o ogłoszeniu zaproszenia do składania ofert sprzedaży do 764.708 sztuk akcji spółki - poinformowała BioMaxima w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-12-01T09:10:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Rezygnuja-z-budowy-drog-125-osob-moze-stracic-prace-9237901.html",
-      "url": "https://www.bankier.pl/wiadomosc/Rezygnuja-z-budowy-drog-125-osob-moze-stracic-prace-9237901.html",
-      "title": "Nie chcą już budować dróg. Zwolnią 125 pracowników Giełdowa spółka Onde wycofuje się z budownictwa drogowego i planuje zwolnić około 125 pracowników. Jej decyzja wpisuje się w rosnącą skalę redukcji zatrudnienia w regionie - od stycznia do końca października 2026 r. do zwolnień grupowych w kujawsko-pomorskiem zgłoszono 1419 osób. To o 218 proc. więcej niż rok wcześniej.",
-      "content_html": "",
-      "date_published": "2026-12-01T09:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Trigon-DM-obnizyl-cene-docelowa-akcji-Dadelo-do-95-zl-9237907.html",
-      "url": "https://www.bankier.pl/wiadomosc/Trigon-DM-obnizyl-cene-docelowa-akcji-Dadelo-do-95-zl-9237907.html",
-      "title": "Trigon DM obniżył cenę docelową akcji Dadelo do 95 zł Analitycy Trigon DM w raporcie z 1 grudnia obniżyli cenę docelową akcji Dadelo do 95 zł z 102 zł wcześniej, wydając rekomendację \"kupuj\".",
-      "content_html": "",
-      "date_published": "2026-12-01T08:58:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Rynek-chipow-eksploduje-Prognoza-na-2027-rok-mocno-w-gore-9237898.html",
-      "url": "https://www.bankier.pl/wiadomosc/Rynek-chipow-eksploduje-Prognoza-na-2027-rok-mocno-w-gore-9237898.html",
-      "title": "Rynek chipów eksploduje. Prognoza na 2027 rok mocno w górę Światowy rynek półprzewodników wzrośnie w 2027 r. o 44,1 proc. do ok. 2,6 bln USD, po skoku o 127 proc. do 1,8 bln USD w 2026 r., wynika z jesiennej prognozy World Semiconductor Trade Statistics (WSTS).",
-      "content_html": "",
-      "date_published": "2026-12-01T08:45:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Szpiegostwo-tajemnice-i-sadowa-wojna-gigantow-Apple-i-OpenAI-ida-na-noze-9237877.html",
-      "url": "https://www.bankier.pl/wiadomosc/Szpiegostwo-tajemnice-i-sadowa-wojna-gigantow-Apple-i-OpenAI-ida-na-noze-9237877.html",
-      "title": "Szpiegostwo, tajemnice i sądowa wojna gigantów. Apple i OpenAI idą na noże Wojna o talenty i technologie w Dolinie Krzemowej nabiera tempa. Apple twierdzi, że twórca ChatGPT wykradł co najmniej 481 tajemnic handlowych. W centrum afery znalazł się Tang Tan – były menedżer giganta z Cupertino, który dziś kieruje działem sprzętowym w OpenAI.",
-      "content_html": "",
-      "date_published": "2026-12-01T08:10:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Grupa-Azoty-przedluzyla-porozumienia-z-instytucjami-finansujacymi-9237869.html",
-      "url": "https://www.bankier.pl/wiadomosc/Grupa-Azoty-przedluzyla-porozumienia-z-instytucjami-finansujacymi-9237869.html",
-      "title": "Grupa Azoty przedłużyła porozumienia z instytucjami finansującymi Grupa Azoty zawarła w imieniu własnym oraz wybranych spółek z grupy aneks z 11 instytucjami finansującymi wydłużający okres obowiązywania porozumienia do 22 grudnia 2026 roku - poinformowała spółka w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-12-01T07:28:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Pekabex-w-III-kw-26-mial-4-2-mln-zl-straty-netto-j-d-zgodnie-z-oczekiwaniami-9237867.html",
-      "url": "https://www.bankier.pl/wiadomosc/Pekabex-w-III-kw-26-mial-4-2-mln-zl-straty-netto-j-d-zgodnie-z-oczekiwaniami-9237867.html",
-      "title": "Pekabex rozczarował wynikami. Przychody o 15 proc. poniżej prognoz Przychody Pekabex w III kwartale 2026 r. wyniosły 502,7 mln zł, strata operacyjna wyniosła 4,5 mln zł, a strata netto j.d. była na poziomie 4,2 mln zł - poinformowała spółka w raporcie. Konsensus PAP Biznes zakładał 592,1 mln zł przychodów, 0,2 mln zł zysku operacyjnego i 4,2 mln zł straty netto.",
-      "content_html": "",
-      "date_published": "2026-12-01T07:16:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Jensen-Huang-pod-lupa-Kongresu-Polityczna-awantura-przed-przesluchaniem-9237822.html",
-      "url": "https://www.bankier.pl/wiadomosc/Jensen-Huang-pod-lupa-Kongresu-Polityczna-awantura-przed-przesluchaniem-9237822.html",
-      "title": "Jensen Huang pod lupą Kongresu. Polityczna awantura przed przesłuchaniem Komisja ds. wywiadu Izby Reprezentantów nie weźmie udziału we wtorkowym przesłuchaniu szefa Nvidii Jensena Huanga. Lider Demokratów oskarżył Republikanów o próbę wyciszenia afery.",
-      "content_html": "",
-      "date_published": "2026-12-01T07:05:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Wielton-w-III-kw-26-mial-19-2-mln-zl-straty-netto-j-d-oczekiwano-15-1-mln-zl-straty-9237859.html",
-      "url": "https://www.bankier.pl/wiadomosc/Wielton-w-III-kw-26-mial-19-2-mln-zl-straty-netto-j-d-oczekiwano-15-1-mln-zl-straty-9237859.html",
-      "title": "Duża poprawa w Wieltonie. Strata netto spadła o ponad 79 mln zł Przychody grupy Wielton w III kwartale 2026 r. wyniosły 590,1 mln zł, zysk operacyjny wyniósł około 0,9 mln zł, a strata netto j.d. była na poziomie 19,2 mln zł - wynika z wyliczeń PAP Biznes na podstawie raportu spółki. Konsensus PAP Biznes zakładał 599,4 mln zł przychodów, 1,7 mln zł straty EBIT i 15,1 mln zł straty netto.",
-      "content_html": "",
-      "date_published": "2026-12-01T06:50:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/USA-ostrzegaja-firmy-przed-Chinami-Ryzyko-nie-jest-hipotetyczne-9237819.html",
-      "url": "https://www.bankier.pl/wiadomosc/USA-ostrzegaja-firmy-przed-Chinami-Ryzyko-nie-jest-hipotetyczne-9237819.html",
-      "title": "USA ostrzegają firmy przed Chinami. „Ryzyko nie jest hipotetyczne” Administracja USA wydała w poniedziałek ostrzeżenie dla amerykańskich firm przed rosnącym ryzykiem prowadzenia biznesu w Chinach. Ma to związek z chińskimi regulacjami zabraniającymi przestrzegania sankcji USA i dywersyfikacji dostaw.",
-      "content_html": "",
-      "date_published": "2026-12-01T06:41:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Nvidia-inwestuje-w-Izraelu-Do-2030-r-powstanie-tam-ponad-200-tys-procesorow-AI-9237816.html",
-      "url": "https://www.bankier.pl/wiadomosc/Nvidia-inwestuje-w-Izraelu-Do-2030-r-powstanie-tam-ponad-200-tys-procesorow-AI-9237816.html",
-      "title": "Nvidia inwestuje w Izraelu. Do 2030 r. powstanie tam ponad 200 tys. procesorów AI Nvidia wraz z partnerami planuje do 2030 r. zainstalować ponad 200 tys. procesorów do obsługi sztucznej inteligencji (AI) w izraelskich centrach danych – podał w poniedziałek dziennik „Haarec”. Inwestycje warte wiele miliardów dolarów mają kilkudziesięciokrotnie zwiększyć liczbę takich podzespołów w kraju.",
-      "content_html": "",
-      "date_published": "2026-12-01T06:40:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Topnieja-szanse-na-podwyzke-stop-procentowych-Grudzien-nie-przyniesie-zmian-w-polityce-RPP-9237350.html",
-      "url": "https://www.bankier.pl/wiadomosc/Topnieja-szanse-na-podwyzke-stop-procentowych-Grudzien-nie-przyniesie-zmian-w-polityce-RPP-9237350.html",
-      "title": "Topnieją szansę na podwyżkę stóp procentowych. Grudzień nie przyniesie zmian w polityce RPP W ostatnich tygodniach wyraźnie zmalały szanse na jakąkolwiek podwyżkę stóp procentowych w Polsce. Wydaje się przesądzone, że na grudniowym posiedzeniu Rada Polityki Pieniężnej znów się wstrzyma.",
-      "content_html": "",
-      "date_published": "2026-12-01T06:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Wzrosty-na-Wall-Street-Nasdaq-dotarl-do-linii-korekty-9237797.html",
-      "url": "https://www.bankier.pl/wiadomosc/Wzrosty-na-Wall-Street-Nasdaq-dotarl-do-linii-korekty-9237797.html",
-      "title": "Wzrosty na Wall Street. Nasdaq dotarł do linii korekty Poniedziałkowa sesja na Wall Street przyniosła wzrosty głównych indeksów. W centrum uwagi pozostają spółki związane ze sztuczną inteligencją. W skali całego miesiąca inwestorzy zanotowali jednak straty, a Nasdaq zniżkuje drugi miesiąc z rzędu.",
-      "content_html": "",
-      "date_published": "2026-11-30T22:12:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Tak-narodzil-sie-gigant-wart-biliony-ChatGPT-konczy-cztery-lata-9237364.html",
-      "url": "https://www.bankier.pl/wiadomosc/Tak-narodzil-sie-gigant-wart-biliony-ChatGPT-konczy-cztery-lata-9237364.html",
-      "title": "Tak narodził się gigant wart biliony. ChatGPT kończy cztery lata ChatGPT, pierwszy powszechnie dostępny asystent sztucznej inteligencji, zadebiutował 30 listopada 2022 r. Cztery lata później narzędzie amerykańskiej firmy OpenAI pozostaje liderem rynku. Rosnącemu zainteresowaniu AI towarzyszą obawy dotyczące zagrożeń związanych z jej rozwojem.",
-      "content_html": "",
-      "date_published": "2026-11-30T20:06:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Kernel-prowadzi-przeglad-opcji-strategicznych-dot-spolek-zaleznych-oraz-aktywow-grupy-9237724.html",
-      "url": "https://www.bankier.pl/wiadomosc/Kernel-prowadzi-przeglad-opcji-strategicznych-dot-spolek-zaleznych-oraz-aktywow-grupy-9237724.html",
-      "title": "Kernel prowadzi przegląd opcji strategicznych dot. spółek zależnych oraz aktywów grupy Kernel Holding prowadzi przegląd opcji strategicznych dotyczących spółek zależnych oraz aktywów grupy - poinformowała spółka w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-11-30T19:20:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Develia-planuje-emisje-obligacji-o-maksymalnej-lacznej-wartosci-nominalnej-160-mln-zl-9237686.html",
-      "url": "https://www.bankier.pl/wiadomosc/Develia-planuje-emisje-obligacji-o-maksymalnej-lacznej-wartosci-nominalnej-160-mln-zl-9237686.html",
-      "title": "Develia planuje emisję obligacji o maksymalnej łącznej wartości nominalnej 160 mln zł Develia planuje emisję 160.000 obligacji serii DVL1230OZ15 o maksymalnej łącznej wartości nominalnej wynoszącej 160 mln zł - poinformowała spółka w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-11-30T18:30:00+01:00"
     }
   ],
   "feed_url": "https://twoj-login.github.io/twoj-repo/bankier-gielda-feed.json"
