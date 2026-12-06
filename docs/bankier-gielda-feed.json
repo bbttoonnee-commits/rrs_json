@@ -4,6 +4,13 @@
   "home_page_url": "https://www.bankier.pl/gielda/wiadomosci/",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/zalozyciel-zary-bogatszy-od-krola-luksusu-bernard-arnault-stracil-pozycje-9239872.html",
+      "url": "https://www.bankier.pl/wiadomosc/zalozyciel-zary-bogatszy-od-krola-luksusu-bernard-arnault-stracil-pozycje-9239872.html",
+      "title": "BLOOMBERG Założyciel Zary bogatszy od króla luksusu. Bernard Arnault stracił pozycję",
+      "content_html": "",
+      "date_published": "2026-12-05T20:55:00+01:00"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/kaczynski-zapowiada-rewolucje-w-spolkach-panstwowych-i-samorzadowych-9239845.html",
       "url": "https://www.bankier.pl/wiadomosc/kaczynski-zapowiada-rewolucje-w-spolkach-panstwowych-i-samorzadowych-9239845.html",
       "title": "Kaczyński zapowiada rewolucję w spółkach państwowych i samorządowych",
@@ -18,16 +25,16 @@
       "date_published": "2026-12-05T11:00:00+01:00"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/bitcoin-najnizej-od-dwoch-lat-lpp-drozsze-niz-dwie-uncje-zlota-skrajnosci-na-rynkach-9239744.html",
-      "url": "https://www.bankier.pl/wiadomosc/bitcoin-najnizej-od-dwoch-lat-lpp-drozsze-niz-dwie-uncje-zlota-skrajnosci-na-rynkach-9239744.html",
-      "title": "WYKRESY TYGODNIA Bitcoin najniżej od dwóch lat, LPP droższe niż dwie uncje złota. Skrajności na rynkach",
+      "id": "https://www.bankier.pl/wiadomosc/wall-street-liczy-na-rajd-pod-koniec-roku-fed-pokrzyzuje-plany-9239765.html",
+      "url": "https://www.bankier.pl/wiadomosc/wall-street-liczy-na-rajd-pod-koniec-roku-fed-pokrzyzuje-plany-9239765.html",
+      "title": "O TYM MÓWI WALL STREET Wall Street liczy na rajd pod koniec roku. Fed pokrzyżuje plany?",
       "content_html": "",
       "date_published": "2026-12-05T06:00:00+01:00"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/wall-street-liczy-na-rajd-pod-koniec-roku-fed-pokrzyzuje-plany-9239765.html",
-      "url": "https://www.bankier.pl/wiadomosc/wall-street-liczy-na-rajd-pod-koniec-roku-fed-pokrzyzuje-plany-9239765.html",
-      "title": "O TYM MÓWI WALL STREET Wall Street liczy na rajd pod koniec roku. Fed pokrzyżuje plany?",
+      "id": "https://www.bankier.pl/wiadomosc/bitcoin-najnizej-od-dwoch-lat-lpp-drozsze-niz-dwie-uncje-zlota-skrajnosci-na-rynkach-9239744.html",
+      "url": "https://www.bankier.pl/wiadomosc/bitcoin-najnizej-od-dwoch-lat-lpp-drozsze-niz-dwie-uncje-zlota-skrajnosci-na-rynkach-9239744.html",
+      "title": "WYKRESY TYGODNIA Bitcoin najniżej od dwóch lat, LPP droższe niż dwie uncje złota. Skrajności na rynkach",
       "content_html": "",
       "date_published": "2026-12-05T06:00:00+01:00"
     },
@@ -240,27 +247,6 @@
       "title": "Giełdy w USA będą \"spać\" tylko godzinę. Nocny handel ruszy 6 grudnia",
       "content_html": "",
       "date_published": "2026-12-04T06:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/sanok-rubber-company-zwiekszyl-liczbe-akcji-w-zaproszeniu-do-sprzedazy-do-1826239-szt-9239525.html",
-      "url": "https://www.bankier.pl/wiadomosc/sanok-rubber-company-zwiekszyl-liczbe-akcji-w-zaproszeniu-do-sprzedazy-do-1826239-szt-9239525.html",
-      "title": "Sanok Rubber Company zwiększył liczbę akcji w zaproszeniu do sprzedaży do 1.826.239 szt.",
-      "content_html": "",
-      "date_published": "2026-12-03T23:05:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/rotacja-na-rynku-polprzewodnikow-i-alarm-nsa-po-raporcie-anthropic-amd-i-micron-mocno-w-gore-przy-spadku-nvidii-9239526.html",
-      "url": "https://www.bankier.pl/wiadomosc/rotacja-na-rynku-polprzewodnikow-i-alarm-nsa-po-raporcie-anthropic-amd-i-micron-mocno-w-gore-przy-spadku-nvidii-9239526.html",
-      "title": "Rotacja na rynku półprzewodników i alarm NSA po raporcie Anthropic. AMD i Micron mocno w górę przy spadku Nvidii",
-      "content_html": "",
-      "date_published": "2026-12-03T22:24:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/creotech-quantum-podpisal-umowe-w-ramach-projektu-realizowanego-na-zlecenie-parp-9239518.html",
-      "url": "https://www.bankier.pl/wiadomosc/creotech-quantum-podpisal-umowe-w-ramach-projektu-realizowanego-na-zlecenie-parp-9239518.html",
-      "title": "Creotech Quantum podpisał umowę w ramach projektu realizowanego na zlecenie PARP",
-      "content_html": "",
-      "date_published": "2026-12-03T20:50:00+01:00"
     }
   ],
   "feed_url": "https://twoj-login.github.io/twoj-repo/bankier-gielda-feed.json"
