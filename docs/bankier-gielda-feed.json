@@ -4,6 +4,13 @@
   "home_page_url": "https://www.bankier.pl/gielda/wiadomosci/",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/prokuratura-usa-broni-szefa-nvidii-nie-ma-dowodow-na-zlamanie-prawa-9239941.html",
+      "url": "https://www.bankier.pl/wiadomosc/prokuratura-usa-broni-szefa-nvidii-nie-ma-dowodow-na-zlamanie-prawa-9239941.html",
+      "title": "Prokuratura USA broni szefa Nvidii. \"Nie ma dowodów na złamanie prawa\"",
+      "content_html": "",
+      "date_published": "2026-12-06T20:00:00+01:00"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/wronski-agencje-ratingowe-wierza-w-polska-gospodarke-ale-nie-w-konsensus-polityczny-9239891.html",
       "url": "https://www.bankier.pl/wiadomosc/wronski-agencje-ratingowe-wierza-w-polska-gospodarke-ale-nie-w-konsensus-polityczny-9239891.html",
       "title": "Wroński: Agencje ratingowe wierzą w polską gospodarkę, ale nie w konsensus polityczny",
@@ -58,27 +65,6 @@
       "title": "WYKRESY TYGODNIA Bitcoin najniżej od dwóch lat, LPP droższe niż dwie uncje złota. Skrajności na rynkach",
       "content_html": "",
       "date_published": "2026-12-05T06:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/nawet-kiepskie-payrollsy-nie-pomogly-nasdaq-spadl-pociagniety-przez-tonaca-nvidie-9239789.html",
-      "url": "https://www.bankier.pl/wiadomosc/nawet-kiepskie-payrollsy-nie-pomogly-nasdaq-spadl-pociagniety-przez-tonaca-nvidie-9239789.html",
-      "title": "Nawet kiepskie „payrollsy” nie pomogły. Nasdaq spadł pociągnięty przez tonącą Nvidię Mocno zniżkujące notowania Nvidii przesądziły o losach piątkowej sesji na Wall Street. Nasdaq zaliczył przeszło 2-procentowy spadek pomimo rozczarowujących danych z amerykańskiego rynku pracy, co złagodziło oczekiwania na podwyżki stóp w Rezerwie Federalnej.",
-      "content_html": "",
-      "date_published": "2026-12-04T22:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/polimex-mostostal-zawarl-z-ethosenergy-poland-dwie-umowy-o-lacznej-max-wartosci-816-mln-zl-9239782.html",
-      "url": "https://www.bankier.pl/wiadomosc/polimex-mostostal-zawarl-z-ethosenergy-poland-dwie-umowy-o-lacznej-max-wartosci-816-mln-zl-9239782.html",
-      "title": "Polimex Mostostal zawarł z EthosEnergy Poland dwie umowy o łącznej max wartości 81,6 mln zł",
-      "content_html": "",
-      "date_published": "2026-12-04T20:35:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/z-ebc-do-davos-christine-lagarde-christine-lagarde-wybrana-na-przewodniczaca-swiatowego-forum-ekonomicznego-9239770.html",
-      "url": "https://www.bankier.pl/wiadomosc/z-ebc-do-davos-christine-lagarde-christine-lagarde-wybrana-na-przewodniczaca-swiatowego-forum-ekonomicznego-9239770.html",
-      "title": "Z EBC do Davos. Christine Lagarde wybrana na przewodniczącą Światowego Forum Ekonomicznego",
-      "content_html": "",
-      "date_published": "2026-12-04T20:20:00+01:00"
     }
   ],
   "feed_url": "https://twoj-login.github.io/twoj-repo/bankier-gielda-feed.json"
