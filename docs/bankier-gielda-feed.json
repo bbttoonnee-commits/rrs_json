@@ -4,9 +4,30 @@
   "home_page_url": "https://www.bankier.pl/gielda/wiadomosci/",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/wronski-agencje-ratingowe-wierza-w-polska-gospodarke-ale-nie-w-konsensus-polityczny-9239891.html",
+      "url": "https://www.bankier.pl/wiadomosc/wronski-agencje-ratingowe-wierza-w-polska-gospodarke-ale-nie-w-konsensus-polityczny-9239891.html",
+      "title": "Wroński: Agencje ratingowe wierzą w polską gospodarkę, ale nie w konsensus polityczny",
+      "content_html": "",
+      "date_published": "2026-12-06T18:00:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/ulica-przy-siedzibie-cd-projekt-otrzyma-nazwe-nawiazujaca-do-wiedzmina-9239931.html",
+      "url": "https://www.bankier.pl/wiadomosc/ulica-przy-siedzibie-cd-projekt-otrzyma-nazwe-nawiazujaca-do-wiedzmina-9239931.html",
+      "title": "Ulica przy siedzibie CD Projekt otrzyma nazwę nawiązującą do Wiedźmina",
+      "content_html": "",
+      "date_published": "2026-12-06T15:00:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/od-polowy-marca-bezplatny-przejazd-autostrada-a4-miedzy-krakowem-i-katowicami-9239930.html",
+      "url": "https://www.bankier.pl/wiadomosc/od-polowy-marca-bezplatny-przejazd-autostrada-a4-miedzy-krakowem-i-katowicami-9239930.html",
+      "title": "Koniec opłat na A4 Kraków-Katowice. Kierowcy zaoszczędzą 72 złote",
+      "content_html": "",
+      "date_published": "2026-12-06T14:50:00+01:00"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/zalozyciel-zary-bogatszy-od-krola-luksusu-bernard-arnault-stracil-pozycje-9239872.html",
       "url": "https://www.bankier.pl/wiadomosc/zalozyciel-zary-bogatszy-od-krola-luksusu-bernard-arnault-stracil-pozycje-9239872.html",
-      "title": "BLOOMBERG Zmiana na szczycie najbogatszych Europejczyków. Ortega wyprzedził Arnaulta",
+      "title": "BLOOMBERG Zaskakująca zmiana na szczycie najbogatszych Europejczyków",
       "content_html": "",
       "date_published": "2026-12-05T20:55:00+01:00"
     },
@@ -58,160 +79,6 @@
       "title": "Z EBC do Davos. Christine Lagarde wybrana na przewodniczącą Światowego Forum Ekonomicznego",
       "content_html": "",
       "date_published": "2026-12-04T20:20:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/zarzadca-pkp-cargo-rozpoczyna-realizacje-programu-zmian-9239739.html",
-      "url": "https://www.bankier.pl/wiadomosc/zarzadca-pkp-cargo-rozpoczyna-realizacje-programu-zmian-9239739.html",
-      "title": "Zarządca PKP Cargo rozpoczyna realizację programu zmian",
-      "content_html": "",
-      "date_published": "2026-12-04T18:20:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/energa-wybuduje-hybrydowe-instalacje-oze-z-magazynami-energii-9239731.html",
-      "url": "https://www.bankier.pl/wiadomosc/energa-wybuduje-hybrydowe-instalacje-oze-z-magazynami-energii-9239731.html",
-      "title": "Energa wybuduje hybrydowe instalacje OZE z magazynami energii",
-      "content_html": "",
-      "date_published": "2026-12-04T17:50:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/zortrax-ma-umowe-agencyjna-dot-pozyskania-finansowania-strategicznego-9239727.html",
-      "url": "https://www.bankier.pl/wiadomosc/zortrax-ma-umowe-agencyjna-dot-pozyskania-finansowania-strategicznego-9239727.html",
-      "title": "Zortrax ma umowę agencyjną dot. pozyskania finansowania strategicznego",
-      "content_html": "",
-      "date_published": "2026-12-04T17:30:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/prezes-benefit-systems-robert-sokolowski-zlozyl-rezygnacje-9239725.html",
-      "url": "https://www.bankier.pl/wiadomosc/prezes-benefit-systems-robert-sokolowski-zlozyl-rezygnacje-9239725.html",
-      "title": "Prezes Benefit Systems Robert Sokołowski złożył rezygnację",
-      "content_html": "",
-      "date_published": "2026-12-04T17:20:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/historyczny-rekord-lpp-wyciagnal-wig20-na-plus-ogloszono-zmiany-w-indeksach-jaki-byl-ich-wplyw-na-notowania-9239721.html",
-      "url": "https://www.bankier.pl/wiadomosc/historyczny-rekord-lpp-wyciagnal-wig20-na-plus-ogloszono-zmiany-w-indeksach-jaki-byl-ich-wplyw-na-notowania-9239721.html",
-      "title": "SESJA NA GPW Historyczny rekord LPP wyciągnął WIG20 na plus. Ogłoszono zmiany w indeksach: jaki był ich wpływ na notowania? Piątkowa sesja na GPW przyniosła mieszane nastroje i wyraźną polaryzację wśród największych spółek. Podczas gdy potężne wybicie kursu LPP na nowe historyczne szczyty zapewniło wzrost indeksowi blue chipów, szeroki rynek lekko stracił pod ciężarem wyprzedaży walorów sektora bankowego oraz spółek surowcowych i energetycznych. Wszystko to działo się w cieniu słabych danych z amerykańskiego rynku pracy oraz przeceny gigantów technologicznych za oceanem.",
-      "content_html": "",
-      "date_published": "2026-12-04T17:13:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/monnari-za-najwazniejszy-cel-w-2027-roku-stawia-sobie-poprawe-rentownosci-9239709.html",
-      "url": "https://www.bankier.pl/wiadomosc/monnari-za-najwazniejszy-cel-w-2027-roku-stawia-sobie-poprawe-rentownosci-9239709.html",
-      "title": "Monnari za najważniejszy cel w 2027 roku stawia sobie poprawę rentowności",
-      "content_html": "",
-      "date_published": "2026-12-04T16:50:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/polska-zbrojeniowka-zdobywa-zagraniczne-zamowienia-litwa-i-holandia-kupuja-pioruny-9239653.html",
-      "url": "https://www.bankier.pl/wiadomosc/polska-zbrojeniowka-zdobywa-zagraniczne-zamowienia-litwa-i-holandia-kupuja-pioruny-9239653.html",
-      "title": "Polska zbrojeniówka zdobywa zagraniczne zamówienia. Litwa i Holandia kupują Pioruny",
-      "content_html": "",
-      "date_published": "2026-12-04T16:44:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/prezes-nvidii-pod-ostrzalem-senatorow-trump-chce-zakonczenia-przesluchan-9239707.html",
-      "url": "https://www.bankier.pl/wiadomosc/prezes-nvidii-pod-ostrzalem-senatorow-trump-chce-zakonczenia-przesluchan-9239707.html",
-      "title": "Prezes Nvidii pod ostrzałem senatorów. Trump chce zakończenia przesłuchań Prezydent USA Donald Trump powiedział w piątek, że podczas przesłuchań szefa Nvidii Jensena Huanga przed komisją Senatu nie widział nic, co mogłoby zmusić Huanga do opuszczenia firmy. Oznajmił, że chce zakończenia wysłuchań przed Kongresem, by Huang mógł wrócić do pracy.",
-      "content_html": "",
-      "date_published": "2026-12-04T16:32:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/nwz-eurotelu-zdecyduje-ws-buybacku-9239700.html",
-      "url": "https://www.bankier.pl/wiadomosc/nwz-eurotelu-zdecyduje-ws-buybacku-9239700.html",
-      "title": "NWZ Eurotelu zdecyduje ws. buybacku",
-      "content_html": "",
-      "date_published": "2026-12-04T16:20:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/bogdanka-szykuje-wielka-inwestycje-powstanie-nowy-szyb-wydobywczy-9239733.html",
-      "url": "https://www.bankier.pl/wiadomosc/bogdanka-szykuje-wielka-inwestycje-powstanie-nowy-szyb-wydobywczy-9239733.html",
-      "title": "Bogdanka szykuje wielką inwestycję. Powstanie nowy szyb wydobywczy?",
-      "content_html": "",
-      "date_published": "2026-12-04T16:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/projekt-spolki-zaleznej-nanogroup-wybrany-do-dofinansowania-przez-ncbir-9239692.html",
-      "url": "https://www.bankier.pl/wiadomosc/projekt-spolki-zaleznej-nanogroup-wybrany-do-dofinansowania-przez-ncbir-9239692.html",
-      "title": "Projekt spółki zależnej NanoGroup wybrany do dofinansowania przez NCBiR",
-      "content_html": "",
-      "date_published": "2026-12-04T15:45:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/akcjonariusz-wiekszosciowy-wittchen-nie-zlozy-ofert-sprzedazy-akcji-w-odpowiedzi-na-zaproszenie-9239674.html",
-      "url": "https://www.bankier.pl/wiadomosc/akcjonariusz-wiekszosciowy-wittchen-nie-zlozy-ofert-sprzedazy-akcji-w-odpowiedzi-na-zaproszenie-9239674.html",
-      "title": "Akcjonariusz większościowy Wittchen nie złoży ofert sprzedaży akcji w odpowiedzi na zaproszenie",
-      "content_html": "",
-      "date_published": "2026-12-04T14:40:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/tym-beda-zyly-rynki-decyzja-fed-i-amerykanska-inflacja-9239673.html",
-      "url": "https://www.bankier.pl/wiadomosc/tym-beda-zyly-rynki-decyzja-fed-i-amerykanska-inflacja-9239673.html",
-      "title": "Tym będą żyły rynki: decyzja Fed i amerykańska inflacja",
-      "content_html": "",
-      "date_published": "2026-12-04T14:40:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/nanogroup-ma-list-intencyjny-ws-potencjalnej-inwestycji-o-wartosci-do-8-mln-usd-9239661.html",
-      "url": "https://www.bankier.pl/wiadomosc/nanogroup-ma-list-intencyjny-ws-potencjalnej-inwestycji-o-wartosci-do-8-mln-usd-9239661.html",
-      "title": "NanoGroup ma list intencyjny ws. potencjalnej inwestycji o wartości do 8 mln USD",
-      "content_html": "",
-      "date_published": "2026-12-04T14:25:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/atende-ma-umowy-o-lacznej-wartosci-1549-mln-zl-netto-9239658.html",
-      "url": "https://www.bankier.pl/wiadomosc/atende-ma-umowy-o-lacznej-wartosci-1549-mln-zl-netto-9239658.html",
-      "title": "Atende ma umowy o łącznej wartości 154,9 mln zł netto",
-      "content_html": "",
-      "date_published": "2026-12-04T14:15:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/equnico-chce-mocniej-wejsc-na-polski-rynek-i-zwiekszyc-przychody-do-1-mld-zl-w-29-wywiad-9239626.html",
-      "url": "https://www.bankier.pl/wiadomosc/equnico-chce-mocniej-wejsc-na-polski-rynek-i-zwiekszyc-przychody-do-1-mld-zl-w-29-wywiad-9239626.html",
-      "title": "Equnico chce mocniej wejść na polski rynek i zwiększyć przychody do 1 mld zł w ‘29",
-      "content_html": "",
-      "date_published": "2026-12-04T13:20:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/citi-handlowy-zaklada-wzrost-szybszy-niz-rynek-i-maksymalizacje-dywidend-9239627.html",
-      "url": "https://www.bankier.pl/wiadomosc/citi-handlowy-zaklada-wzrost-szybszy-niz-rynek-i-maksymalizacje-dywidend-9239627.html",
-      "title": "Citi Handlowy zakłada wzrost szybszy niż rynek i maksymalizację dywidend",
-      "content_html": "",
-      "date_published": "2026-12-04T13:20:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/cena-taka-ze-na-oki-kupisz-tylko-3-akcje-tej-spolki-dwie-uncje-zlota-za-jeden-walor-lpp-9239630.html",
-      "url": "https://www.bankier.pl/wiadomosc/cena-taka-ze-na-oki-kupisz-tylko-3-akcje-tej-spolki-dwie-uncje-zlota-za-jeden-walor-lpp-9239630.html",
-      "title": "Cena taka, że na OKI kupisz tylko 3 akcje tej spółki. Dwie uncje złota za jeden walor LPP",
-      "content_html": "",
-      "date_published": "2026-12-04T13:20:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/ropa-spadnie-w-rejon-70-dol-za-barylke-powodem-polityczny-zwrot-w-usa-i-nadpodaz-9239613.html",
-      "url": "https://www.bankier.pl/wiadomosc/ropa-spadnie-w-rejon-70-dol-za-barylke-powodem-polityczny-zwrot-w-usa-i-nadpodaz-9239613.html",
-      "title": "Ropa spadnie w rejon 70 dol. za baryłkę? Powodem polityczny zwrot w USA i nadpodaż",
-      "content_html": "",
-      "date_published": "2026-12-04T13:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/b-handlowy-chce-maksymalizowac-wyplaty-dywidend-w-kredytach-chce-rosnac-szybciej-niz-rynek-9239621.html",
-      "url": "https://www.bankier.pl/wiadomosc/b-handlowy-chce-maksymalizowac-wyplaty-dywidend-w-kredytach-chce-rosnac-szybciej-niz-rynek-9239621.html",
-      "title": "B. Handlowy chce maksymalizować wypłaty dywidend; w kredytach chce rosnąć szybciej niż rynek",
-      "content_html": "",
-      "date_published": "2026-12-04T12:50:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/krotki-zryw-zlota-i-rajd-creotech-quantum-kto-zyskuje-gdy-krypto-krwawi-9239570.html",
-      "url": "https://www.bankier.pl/wiadomosc/krotki-zryw-zlota-i-rajd-creotech-quantum-kto-zyskuje-gdy-krypto-krwawi-9239570.html",
-      "title": "Krótki zryw złota i rajd Creotech Quantum. Kto zyskuje, gdy krypto krwawi?",
-      "content_html": "",
-      "date_published": "2026-12-04T11:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/wyniki-lpp-pokazuja-poprawe-lfl-mocny-online-i-wysokie-marze-w-iii-kw-dm-bos-opinia-9239559.html",
-      "url": "https://www.bankier.pl/wiadomosc/wyniki-lpp-pokazuja-poprawe-lfl-mocny-online-i-wysokie-marze-w-iii-kw-dm-bos-opinia-9239559.html",
-      "title": "OPINIA DM BOŚ Wyniki LPP pokazują poprawę LFL, mocny online i wysokie marże w III kw.",
-      "content_html": "",
-      "date_published": "2026-12-04T10:20:00+01:00"
     }
   ],
   "feed_url": "https://twoj-login.github.io/twoj-repo/bankier-gielda-feed.json"
