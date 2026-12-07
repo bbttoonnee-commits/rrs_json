@@ -4,6 +4,27 @@
   "home_page_url": "https://www.bankier.pl/gielda/wiadomosci/",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/ppk-czy-oki-dlaczego-tych-dwoch-sposobow-nie-warto-traktowac-jak-konkurentow-9239938.html",
+      "url": "https://www.bankier.pl/wiadomosc/ppk-czy-oki-dlaczego-tych-dwoch-sposobow-nie-warto-traktowac-jak-konkurentow-9239938.html",
+      "title": "PPK czy OKI? Dlaczego tych dwóch sposobów nie warto traktować jak konkurentów",
+      "content_html": "",
+      "date_published": "2026-12-07T06:00:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/jak-emocje-i-pospiech-wplywaja-na-wyniki-inwestycji-9239949.html",
+      "url": "https://www.bankier.pl/wiadomosc/jak-emocje-i-pospiech-wplywaja-na-wyniki-inwestycji-9239949.html",
+      "title": "DROGA DO 1000% Jak emocje i pośpiech wpływają na wyniki inwestycji",
+      "content_html": "",
+      "date_published": "2026-12-07T06:00:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/polacy-rusza-po-lokaty-bez-podatku-belki-a-co-z-gielda-9239948.html",
+      "url": "https://www.bankier.pl/wiadomosc/polacy-rusza-po-lokaty-bez-podatku-belki-a-co-z-gielda-9239948.html",
+      "title": "OKI Polacy ruszą po lokaty bez podatku Belki. A co z giełdą?",
+      "content_html": "",
+      "date_published": "2026-12-07T06:00:00+01:00"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/prokuratura-usa-broni-szefa-nvidii-nie-ma-dowodow-na-zlamanie-prawa-9239941.html",
       "url": "https://www.bankier.pl/wiadomosc/prokuratura-usa-broni-szefa-nvidii-nie-ma-dowodow-na-zlamanie-prawa-9239941.html",
       "title": "Prokuratura USA broni szefa Nvidii. \"Nie ma dowodów na złamanie prawa\"",
@@ -51,20 +72,6 @@
       "title": "Partner Nvidii powiązany z chińskim państwem. Niepokojące ustalenia CBS",
       "content_html": "",
       "date_published": "2026-12-05T11:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/wall-street-liczy-na-rajd-pod-koniec-roku-fed-pokrzyzuje-plany-9239765.html",
-      "url": "https://www.bankier.pl/wiadomosc/wall-street-liczy-na-rajd-pod-koniec-roku-fed-pokrzyzuje-plany-9239765.html",
-      "title": "O TYM MÓWI WALL STREET Wall Street liczy na rajd pod koniec roku. Fed pokrzyżuje plany?",
-      "content_html": "",
-      "date_published": "2026-12-05T06:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/bitcoin-najnizej-od-dwoch-lat-lpp-drozsze-niz-dwie-uncje-zlota-skrajnosci-na-rynkach-9239744.html",
-      "url": "https://www.bankier.pl/wiadomosc/bitcoin-najnizej-od-dwoch-lat-lpp-drozsze-niz-dwie-uncje-zlota-skrajnosci-na-rynkach-9239744.html",
-      "title": "WYKRESY TYGODNIA Bitcoin najniżej od dwóch lat, LPP droższe niż dwie uncje złota. Skrajności na rynkach",
-      "content_html": "",
-      "date_published": "2026-12-05T06:00:00+01:00"
     }
   ],
   "feed_url": "https://twoj-login.github.io/twoj-repo/bankier-gielda-feed.json"
