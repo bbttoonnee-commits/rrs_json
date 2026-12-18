@@ -4,6 +4,13 @@
   "home_page_url": "https://www.bankier.pl/gielda/wiadomosci/",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/w-wyniku-cyberataku-na-orlen-zamkniete-stacje-paliw-na-litwie-i-slowacji-klopoty-z-platnosciami-w-polsce-9242631.html",
+      "url": "https://www.bankier.pl/wiadomosc/w-wyniku-cyberataku-na-orlen-zamkniete-stacje-paliw-na-litwie-i-slowacji-klopoty-z-platnosciami-w-polsce-9242631.html",
+      "title": "W wyniku cyberataku na Orlen zamknięte stacje paliw na Litwie i Słowacji, kłopoty z płatnościami w Polsce W wyniku czwartkowego cyberataku na infrastrukturę Orlenu dochodziło do problemów z płatnościami za paliwo na polskich stacjach koncernu. Litewskie i słowackie stacje koncernu zostały zamknięte, a na lotnisku im. Chopina dochodziło do opóźnień w tankowaniu samolotów.",
+      "content_html": "",
+      "date_published": "2026-12-17T23:45:00+01:00"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/captor-therapeutics-zawarl-umowe-o-wspolpracy-badawczej-z-isomorphic-labs-otrzyma-12-mln-usd-oplaty-wstepnej-9242627.html",
       "url": "https://www.bankier.pl/wiadomosc/captor-therapeutics-zawarl-umowe-o-wspolpracy-badawczej-z-isomorphic-labs-otrzyma-12-mln-usd-oplaty-wstepnej-9242627.html",
       "title": "Captor Therapeutics zawarł umowę o współpracy badawczej z Isomorphic Labs; otrzyma 12 mln USD opłaty wstępnej Captor Therapeutics zawarł umowę o współpracy badawczej z Isomorphic Labs. Na mocy umowy spółka otrzyma opłatę wstępną w wysokości 12 mln USD - podała spółka w komunikacie.",
@@ -200,13 +207,6 @@
       "date_published": "2026-12-17T08:20:00+01:00"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/wig20-na-poziomie-4400-pkt-do-konca-2027-roku-analitycy-podali-prognozy-9242293.html",
-      "url": "https://www.bankier.pl/wiadomosc/wig20-na-poziomie-4400-pkt-do-konca-2027-roku-analitycy-podali-prognozy-9242293.html",
-      "title": "WIG20 na poziomie 4400 pkt do końca 2027 roku? Analitycy podali prognozy Wzrost EPS spółek z WIG20 możliwy jest na poziomie 2 proc. w 2027 roku i 6 proc. w 2028 roku, a najwyższy dwuletni średnioroczny wzrost EPS (CAGR) w latach 2026–2028 oczekiwany jest w przypadku Modivo, Allegro, CDR i Erste BPL - wskazało BM mBanku w strategii na rynek akcji w 2027 roku.",
-      "content_html": "",
-      "date_published": "2026-12-17T07:00:00+01:00"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/idzie-wielka-fala-emisji-na-gpw-na-liscie-potencjalnych-debiutantow-znane-marki-9242294.html",
       "url": "https://www.bankier.pl/wiadomosc/idzie-wielka-fala-emisji-na-gpw-na-liscie-potencjalnych-debiutantow-znane-marki-9242294.html",
       "title": "Idzie wielka fala emisji na GPW. Na liście potencjalnych debiutantów znane marki Według danych GPW i obliczeń BM mBanku, w 2026 roku przeprowadzono ponad 45 transakcji IPO, SPO i ABB (+18 proc. rdr.) o łącznej wartości przekraczającej 20 mld zł (+5 proc. rdr.). W kolejnych kwartałach na GPW nadal istnieć będzie znaczny potencjał podaży akcji i emisji kapitałowych - wskazało BM mBanku w strategii na rynek akcji w 2027 roku.",
@@ -214,11 +214,11 @@
       "date_published": "2026-12-17T07:00:00+01:00"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/pierwsze-oferty-oki-juz-na-stole-sprawdzamy-co-i-za-ile-szykuja-banki-brokerzy-i-tfi-9242188.html",
-      "url": "https://www.bankier.pl/wiadomosc/pierwsze-oferty-oki-juz-na-stole-sprawdzamy-co-i-za-ile-szykuja-banki-brokerzy-i-tfi-9242188.html",
-      "title": "Pierwsze oferty OKI już na stole. Sprawdzamy, co i za ile szykują banki, brokerzy i TFI Już 1 stycznia 2027 roku w życie wejdą przepisy o Osobistych Kontach Inwestycyjnych (OKI). Choć rachunków tych nie da się jeszcze otworzyć, część banków, domów maklerskich i towarzystw funduszy inwestycyjnych pokazała już warunki oraz tabele opłat. Pozostałe instytucje na razie ograniczają się do ogólnych zapowiedzi. Sprawdzamy, co wiadomo na dwa tygodnie przed startem OKI.",
+      "id": "https://www.bankier.pl/wiadomosc/wig20-na-poziomie-4400-pkt-do-konca-2027-roku-analitycy-podali-prognozy-9242293.html",
+      "url": "https://www.bankier.pl/wiadomosc/wig20-na-poziomie-4400-pkt-do-konca-2027-roku-analitycy-podali-prognozy-9242293.html",
+      "title": "WIG20 na poziomie 4400 pkt do końca 2027 roku? Analitycy podali prognozy Wzrost EPS spółek z WIG20 możliwy jest na poziomie 2 proc. w 2027 roku i 6 proc. w 2028 roku, a najwyższy dwuletni średnioroczny wzrost EPS (CAGR) w latach 2026–2028 oczekiwany jest w przypadku Modivo, Allegro, CDR i Erste BPL - wskazało BM mBanku w strategii na rynek akcji w 2027 roku.",
       "content_html": "",
-      "date_published": "2026-12-17T06:00:00+01:00"
+      "date_published": "2026-12-17T07:00:00+01:00"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/na-oki-nie-da-sie-stracic-kto-kiedy-i-do-ilu-zlotych-chroni-pieniadze-inwestorow-9242187.html",
@@ -231,6 +231,13 @@
       "id": "https://www.bankier.pl/wiadomosc/polityka-przejmie-stery-na-polskiej-gieldzie-zmeczony-byk-i-zaklad-na-kogo-stawiac-w-2027-r-9242182.html",
       "url": "https://www.bankier.pl/wiadomosc/polityka-przejmie-stery-na-polskiej-gieldzie-zmeczony-byk-i-zaklad-na-kogo-stawiac-w-2027-r-9242182.html",
       "title": "BLOOMBERG Polityka przejmie stery na polskiej giełdzie? Zmęczony byk i zakład na kogo stawiać w 2027 r. Po dwóch latach spektakularnych wzrostów, które podwoiły wyceny polskich spółek od jesieni 2023 roku, hossa na warszawskim parkiecie zwalnia. Z ankiety Bloomberga przeprowadzonej wśród ośmiu domów maklerskich wynika, że WIG20 może zyskać zaledwie 4 proc. do końca 2027 roku. W cieniu nadchodzących wyborów parlamentarnych i presji fiskalnej inwestorzy muszą porzucić strategię kupowania całego rynku na rzecz rygorystycznej selekcji spółek, czytamy w artykule Bloomberga.",
+      "content_html": "",
+      "date_published": "2026-12-17T06:00:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/pierwsze-oferty-oki-juz-na-stole-sprawdzamy-co-i-za-ile-szykuja-banki-brokerzy-i-tfi-9242188.html",
+      "url": "https://www.bankier.pl/wiadomosc/pierwsze-oferty-oki-juz-na-stole-sprawdzamy-co-i-za-ile-szykuja-banki-brokerzy-i-tfi-9242188.html",
+      "title": "Pierwsze oferty OKI już na stole. Sprawdzamy, co i za ile szykują banki, brokerzy i TFI Już 1 stycznia 2027 roku w życie wejdą przepisy o Osobistych Kontach Inwestycyjnych (OKI). Choć rachunków tych nie da się jeszcze otworzyć, część banków, domów maklerskich i towarzystw funduszy inwestycyjnych pokazała już warunki oraz tabele opłat. Pozostałe instytucje na razie ograniczają się do ogólnych zapowiedzi. Sprawdzamy, co wiadomo na dwa tygodnie przed startem OKI.",
       "content_html": "",
       "date_published": "2026-12-17T06:00:00+01:00"
     },
