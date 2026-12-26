@@ -4,6 +4,13 @@
   "home_page_url": "https://www.bankier.pl/gielda/wiadomosci/",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/inpost-santander-zabka-polski-rynek-przejec-szykuje-sie-do-odbicia-9244032.html",
+      "url": "https://www.bankier.pl/wiadomosc/inpost-santander-zabka-polski-rynek-przejec-szykuje-sie-do-odbicia-9244032.html",
+      "title": "WYWIAD InPost, Santander, Żabka. Polski rynek przejęć szykuje się do odbicia Polski rynek fuzji i przejęć może przyspieszyć w 2027 roku, jeśli nie wystąpią nowe, istotne wstrząsy zewnętrzne - ocenia Paweł Bukowiński, partner zarządzający EY-Parthenon w Polsce. Jego zdaniem 2026 r. przynosi stabilizację liczby transakcji po kilku latach spadków, przy jednoczesnym wyraźnym wzroście ich łącznej ujawnionej wartości, napędzanym przez pojedyncze duże umowy.",
+      "content_html": "",
+      "date_published": "2026-12-26T14:00:00+01:00"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-zatopiona-polacy-pozbywaja-sie-hipotek-a-bezrobotnych-nie-ubywa-9243980.html",
       "url": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-zatopiona-polacy-pozbywaja-sie-hipotek-a-bezrobotnych-nie-ubywa-9243980.html",
       "title": "WYKRESY TYGODNIA Europejska motoryzacja zatopiona, Polacy pozbywają się hipotek, a bezrobotnych nie ubywa Rekordowe ceny działek, problemy europejskiej motoryzacji i wyzwania demograficzne - choć trwa świąteczny tydzień nie zabrakło ciekawych wieści z gospodarki. Sprawdź, jak zmienia się rynek pracy, sektor bankowy i finanse Polaków. Tradycyjnie zapraszamy na podsumowanie tygodnia na wykresach.",
@@ -23,20 +30,6 @@
       "title": "Zielony czwartek na Wall Street. Inwestorzy liczą na kontynuację \"rajdu Świętego Mikołaja” Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
       "content_html": "",
       "date_published": "2026-12-24T20:20:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu-9243895.html",
-      "url": "https://www.bankier.pl/wiadomosc/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu-9243895.html",
-      "title": "Dwie spółki celowe R.Power mają umowę z Bankiem Pekao na 76,7 mln zł kredytu Dwie spółki celowe R.Power zawarły umowę z Bankiem Pekao na łączną kwotę 76,7 mln zł kredytu w formule project finance na budowę elektrowni fotowoltaicznych - poinformował R.Power w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-12-24T11:50:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/grupa-azoty-zawarla-dlugoterminowa-umowe-restrukturyzacji-zadluzenia_8ybiw7w8-9243894.html",
-      "url": "https://www.bankier.pl/wiadomosc/grupa-azoty-zawarla-dlugoterminowa-umowe-restrukturyzacji-zadluzenia_8ybiw7w8-9243894.html",
-      "title": "Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia z instytucjami finansującymi oraz Orlenem - poinformowała w czwartek spółka. Umowa określa m.in. harmonogram spłat zobowiązań oraz reguły współpracy między wierzycielami do końca 2030 roku.",
-      "content_html": "",
-      "date_published": "2026-12-24T11:40:00+01:00"
     }
   ],
   "feed_url": "https://twoj-login.github.io/twoj-repo/bankier-gielda-feed.json"
