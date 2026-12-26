@@ -4,13 +4,6 @@
   "home_page_url": "https://www.bankier.pl/gielda/wiadomosci/",
   "items": [
     {
-      "id": "https://www.bankier.pl/wiadomosc/strazacy-dogaszaja-pozar-hali-produkcyjno-magazynowej-firmy-contimax-w-bochni-9244067.html",
-      "url": "https://www.bankier.pl/wiadomosc/strazacy-dogaszaja-pozar-hali-produkcyjno-magazynowej-firmy-contimax-w-bochni-9244067.html",
-      "title": "Strażacy dogaszają pożar hali produkcyjno-magazynowej firmy Contimax w Bochni Straż pożarna dogasza pożar hali produkcyjno-magazynowej firmy Contimax w Bochni (Małopolskie). Nie ma nowych zarzewi ognia. Strażacy wydobywają materiały z terenu zakładu – poinformował w sobotę rano PAP Paweł Opach z Państwowej Straży Pożarnej w Bochni.",
-      "content_html": "",
-      "date_published": "2026-12-26T18:00:00+01:00"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/tajemnicze-odkrycie-ai-zaniepokoilo-wywiad-usa-zyjemy-w-pozyczonym-czasie-9244065.html",
       "url": "https://www.bankier.pl/wiadomosc/tajemnicze-odkrycie-ai-zaniepokoilo-wywiad-usa-zyjemy-w-pozyczonym-czasie-9244065.html",
       "title": "Tajemnicze odkrycie AI zaniepokoiło wywiad USA. „Żyjemy w pożyczonym czasie” Globalnie banki przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk. Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r.",
@@ -21,6 +14,13 @@
       "id": "https://www.bankier.pl/wiadomosc/koniec-romansu-miedzi-ze-sztuczna-inteligencja-ceny-surowca-spadly-do-rocznego-minimum-9244064.html",
       "url": "https://www.bankier.pl/wiadomosc/koniec-romansu-miedzi-ze-sztuczna-inteligencja-ceny-surowca-spadly-do-rocznego-minimum-9244064.html",
       "title": "OPINIA Koniec „romansu miedzi ze sztuczną inteligencją”? Ceny surowca spadły do rocznego minimum Ceny miedzi spadły w grudniu do najniższego poziomu od roku, na co wpłynęły silniejszy dolar, słabszy popyt ze strony Chin i wątpliwości co do tempa rozwoju sztucznej inteligencji - oceniają eksperci pytani przez CNBC.",
+      "content_html": "",
+      "date_published": "2026-12-26T18:00:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/strazacy-dogaszaja-pozar-hali-produkcyjno-magazynowej-firmy-contimax-w-bochni-9244067.html",
+      "url": "https://www.bankier.pl/wiadomosc/strazacy-dogaszaja-pozar-hali-produkcyjno-magazynowej-firmy-contimax-w-bochni-9244067.html",
+      "title": "Strażacy dogaszają pożar hali produkcyjno-magazynowej firmy Contimax w Bochni Straż pożarna dogasza pożar hali produkcyjno-magazynowej firmy Contimax w Bochni (Małopolskie). Nie ma nowych zarzewi ognia. Strażacy wydobywają materiały z terenu zakładu – poinformował w sobotę rano PAP Paweł Opach z Państwowej Straży Pożarnej w Bochni.",
       "content_html": "",
       "date_published": "2026-12-26T18:00:00+01:00"
     },
@@ -44,13 +44,6 @@
       "title": "Miliardy euro na badania w UE. Sześć państw osiągnęło unijny cel. A Polska? W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
       "content_html": "",
       "date_published": "2026-12-25T06:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/zielony-czwartek-na-wall-street-inwestorzy-licza-na-kontynuacje-rajdu-swietego-mikolaja-9243957.html",
-      "url": "https://www.bankier.pl/wiadomosc/zielony-czwartek-na-wall-street-inwestorzy-licza-na-kontynuacje-rajdu-swietego-mikolaja-9243957.html",
-      "title": "Zielony czwartek na Wall Street. Inwestorzy liczą na kontynuację \"rajdu Świętego Mikołaja” Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
-      "content_html": "",
-      "date_published": "2026-12-24T20:20:00+01:00"
     }
   ],
   "feed_url": "https://twoj-login.github.io/twoj-repo/bankier-gielda-feed.json"
