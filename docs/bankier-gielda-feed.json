@@ -4,6 +4,13 @@
   "home_page_url": "https://www.bankier.pl/gielda/wiadomosci/",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-zatopiona-polacy-pozbywaja-sie-hipotek-a-bezrobotnych-nie-ubywa-9243980.html",
+      "url": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-zatopiona-polacy-pozbywaja-sie-hipotek-a-bezrobotnych-nie-ubywa-9243980.html",
+      "title": "WYKRESY TYGODNIA Europejska motoryzacja zatopiona, Polacy pozbywają się hipotek, a bezrobotnych nie ubywa Rekordowe ceny działek, problemy europejskiej motoryzacji i wyzwania demograficzne - choć trwa świąteczny tydzień nie zabrakło ciekawych wieści z gospodarki. Sprawdź, jak zmienia się rynek pracy, sektor bankowy i finanse Polaków. Tradycyjnie zapraszamy na podsumowanie tygodnia na wykresach.",
+      "content_html": "",
+      "date_published": "2026-12-26T06:00:00+01:00"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/miliardy-euro-na-badania-w-ue-szesc-panstw-osiagnelo-unijny-cel-a-polska-9243917.html",
       "url": "https://www.bankier.pl/wiadomosc/miliardy-euro-na-badania-w-ue-szesc-panstw-osiagnelo-unijny-cel-a-polska-9243917.html",
       "title": "Miliardy euro na badania w UE. Sześć państw osiągnęło unijny cel. A Polska? W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
@@ -30,27 +37,6 @@
       "title": "Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia z instytucjami finansującymi oraz Orlenem - poinformowała w czwartek spółka. Umowa określa m.in. harmonogram spłat zobowiązań oraz reguły współpracy między wierzycielami do końca 2030 roku.",
       "content_html": "",
       "date_published": "2026-12-24T11:40:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/ropa-potaniala-po-slowach-trumpa-w-tym-roku-surowiec-zyskal-ponad-40-procent-9243887.html",
-      "url": "https://www.bankier.pl/wiadomosc/ropa-potaniala-po-slowach-trumpa-w-tym-roku-surowiec-zyskal-ponad-40-procent-9243887.html",
-      "title": "Ropa potaniała po słowach Trumpa. W tym roku surowiec zyskał ponad 40 procent Ceny ropy na świecie spadają drugą sesję z rzędu w reakcji na deklaracje prezydenta USA Donalda Trumpa dotyczące Iranu i solidne dostawy ropy z Zatoki Perskiej przez cieśninę Ormuz - podają maklerzy.",
-      "content_html": "",
-      "date_published": "2026-12-24T07:41:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/brakuje-nowych-biur-w-polsce-czynsze-pojda-w-gore-9243829.html",
-      "url": "https://www.bankier.pl/wiadomosc/brakuje-nowych-biur-w-polsce-czynsze-pojda-w-gore-9243829.html",
-      "title": "RAPORT Brakuje nowych biur w Polsce. Czynsze pójdą w górę W 2026 roku na główne rynki w Polsce trafi około 148 tys. m kw. nowej powierzchni biurowej, blisko 30 proc. więcej rdr. W 2027 roku nowa podaż może utrzymać się na zbliżonym poziomie i wynieść ok. 150 tys. m kw. - ocenia firma doradcza JLL. Eksperci przewidują w przyszłym roku stabilizację popytu.",
-      "content_html": "",
-      "date_published": "2026-12-24T06:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-po-zderzeniu-czolowym-chiny-i-cla-zatopily-akcje-producentow-aut-9243823.html",
-      "url": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-po-zderzeniu-czolowym-chiny-i-cla-zatopily-akcje-producentow-aut-9243823.html",
-      "title": "PODSUMOWANIE 2026 Europejska motoryzacja po zderzeniu czołowym. Chiny i cła zatopiły akcje producentów aut Rok 2026 zapisze się w historii europejskiej motoryzacji jako moment bolesnego zderzenia z nową rzeczywistością. Choć szeroki europejski rynek akcji radził sobie solidnie, to jednak sektor motoryzacyjny znalazł się po przeciwnej stronie barykady. Branżowy benchmark STOXX Europe 600 Automobiles & Parts stracił od stycznia około 17%-19%, stając się jednym z najsłabszych segmentów na parkietach Starego Kontynentu.",
-      "content_html": "",
-      "date_published": "2026-12-24T06:00:00+01:00"
     }
   ],
   "feed_url": "https://twoj-login.github.io/twoj-repo/bankier-gielda-feed.json"
