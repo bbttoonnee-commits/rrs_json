@@ -4,6 +4,27 @@
   "home_page_url": "https://www.bankier.pl/gielda/wiadomosci/",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/ceny-miedzi-pod-presja-po-decyzji-wladz-chile-wydobycie-wstrzymane-9244148.html",
+      "url": "https://www.bankier.pl/wiadomosc/ceny-miedzi-pod-presja-po-decyzji-wladz-chile-wydobycie-wstrzymane-9244148.html",
+      "title": "Ceny miedzi pod presją po decyzji władz Chile. Wydobycie wstrzymane Notowania miedzi na giełdach w poniedziałek się wahają - informują maklerzy.",
+      "content_html": "",
+      "date_published": "2026-12-28T08:04:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/kolejny-tankowiec-trafiony-pociskiem-ceny-ropy-nieznacznie-rosna-9244145.html",
+      "url": "https://www.bankier.pl/wiadomosc/kolejny-tankowiec-trafiony-pociskiem-ceny-ropy-nieznacznie-rosna-9244145.html",
+      "title": "Kolejny tankowiec trafiony pociskiem. Ceny ropy nieznacznie rosną Ceny ropy na świecie rosną nieznacznie, po wcześniejszym spadku. Inwestorzy oceniają sytuację w cieśninie Ormuz i ataki na tankowce - podają maklerzy.",
+      "content_html": "",
+      "date_published": "2026-12-28T07:45:00+01:00"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/oki-w-praktyce-sprawdz-kiedy-zaplacisz-podatek-od-aktywow-9244142.html",
+      "url": "https://www.bankier.pl/wiadomosc/oki-w-praktyce-sprawdz-kiedy-zaplacisz-podatek-od-aktywow-9244142.html",
+      "title": "OKI w praktyce: sprawdź, kiedy zapłacisz podatek od aktywów Zwolnienie z podatku Belki na Osobistym Koncie Inwestycyjnym obowiązuje tylko do 100 tys. zł i dotyczy wyłącznie wybranych polskich aktywów. Powyżej tego limitu inwestorzy zapłacą zryczałtowaną daninę od wartości zgromadzonego kapitału, co wymaga przemyślanej strategii – wyjaśnia w programie „OKI w praktyce” Michał Krajczewski, kierownik zespołu doradztwa inwestycyjnego w Biurze Maklerskim BNP Paribas.",
+      "content_html": "",
+      "date_published": "2026-12-28T07:24:00+01:00"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/sztuczna-inteligencja-skroci-awarie-pradu-o-40-proc-raport-ey-pokazuje-potencjal-9244078.html",
       "url": "https://www.bankier.pl/wiadomosc/sztuczna-inteligencja-skroci-awarie-pradu-o-40-proc-raport-ey-pokazuje-potencjal-9244078.html",
       "title": "Sztuczna inteligencja skróci awarie prądu o 40 proc. Raport EY pokazuje potencjał Pierwsze analizowane wdrożenia AI w sektorze energetycznym wskazują na możliwość obniżenia kosztów operacyjnych o 10–25 proc., zwiększenia wydajności o 3–8 proc. oraz poprawy efektywności energetycznej o 5–8 proc. - wynika z raportu EY \"Sztuczna inteligencja a energetyka: wzajemna zależność\".",
@@ -37,13 +58,6 @@
       "title": "WYWIAD InPost, Santander, Żabka. Polski rynek przejęć szykuje się do odbicia Polski rynek fuzji i przejęć może przyspieszyć w 2027 roku, jeśli nie wystąpią nowe, istotne wstrząsy zewnętrzne - ocenia Paweł Bukowiński, partner zarządzający EY-Parthenon w Polsce. Jego zdaniem 2026 r. przynosi stabilizację liczby transakcji po kilku latach spadków, przy jednoczesnym wyraźnym wzroście ich łącznej ujawnionej wartości, napędzanym przez pojedyncze duże umowy.",
       "content_html": "",
       "date_published": "2026-12-26T14:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-zatopiona-polacy-pozbywaja-sie-hipotek-a-bezrobotnych-nie-ubywa-9243980.html",
-      "url": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-zatopiona-polacy-pozbywaja-sie-hipotek-a-bezrobotnych-nie-ubywa-9243980.html",
-      "title": "WYKRESY TYGODNIA Europejska motoryzacja zatopiona, Polacy pozbywają się hipotek, a bezrobotnych nie ubywa Rekordowe ceny działek, problemy europejskiej motoryzacji i wyzwania demograficzne - choć trwa świąteczny tydzień nie zabrakło ciekawych wieści z gospodarki. Sprawdź, jak zmienia się rynek pracy, sektor bankowy i finanse Polaków. Tradycyjnie zapraszamy na podsumowanie tygodnia na wykresach.",
-      "content_html": "",
-      "date_published": "2026-12-26T06:00:00+01:00"
     }
   ],
   "feed_url": "https://twoj-login.github.io/twoj-repo/bankier-gielda-feed.json"
