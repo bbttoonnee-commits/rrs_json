@@ -4,6 +4,13 @@
   "home_page_url": "https://www.bankier.pl/gielda/wiadomosci/",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/na-wall-street-niewielkie-spadki-po-ataku-usa-na-kube-9244304.html",
+      "url": "https://www.bankier.pl/wiadomosc/na-wall-street-niewielkie-spadki-po-ataku-usa-na-kube-9244304.html",
+      "title": "Na Wall Street niewielkie spadki po ataku USA na Kubę Poniedziałkowa sesja na Wall Street przyniosła niewielkie spadki głównych indeksów w reakcji na atak sił amerykańskich na Kubę. Dodatkowo inwestorzy obawiają się ograniczeń w eksporcie chipów do Chin.",
+      "content_html": "",
+      "date_published": "2026-12-28T22:08:00+01:00"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/ostatnia-sesja-w-roku-na-ksiegowanie-strat-przyniosla-wzrosty-gieldy-w-dniu-ataku-na-kube-9244277.html",
       "url": "https://www.bankier.pl/wiadomosc/ostatnia-sesja-w-roku-na-ksiegowanie-strat-przyniosla-wzrosty-gieldy-w-dniu-ataku-na-kube-9244277.html",
       "title": "SESJA NA GPW Ostatnia sesja w roku na księgowanie strat przyniosła wzrosty. Giełdy w dniu ataku na Kubę Pierwsza poświąteczna sesja na warszawskim parkiecie przebiegła pod znakiem wyraźnego optymizmu i oderwania od nerwowych nastrojów za oceanem. Podczas gdy Wall Street reagowała spadkami na amerykański atak na Kubę, warszawskie indeksy pewnie parły w górę, a mWIG40 wyśrubował kolejne historyczne maksimum. Poniedziałek był ostatnią szansą na transakcje rozliczane jeszcze w 2026 roku.",
@@ -121,13 +128,6 @@
       "title": "Sztuczna inteligencja skróci awarie prądu o 40 proc. Raport EY pokazuje potencjał Pierwsze analizowane wdrożenia AI w sektorze energetycznym wskazują na możliwość obniżenia kosztów operacyjnych o 10–25 proc., zwiększenia wydajności o 3–8 proc. oraz poprawy efektywności energetycznej o 5–8 proc. - wynika z raportu EY \"Sztuczna inteligencja a energetyka: wzajemna zależność\".",
       "content_html": "",
       "date_published": "2026-12-27T10:00:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/strazacy-dogaszaja-pozar-hali-produkcyjno-magazynowej-firmy-contimax-w-bochni-9244067.html",
-      "url": "https://www.bankier.pl/wiadomosc/strazacy-dogaszaja-pozar-hali-produkcyjno-magazynowej-firmy-contimax-w-bochni-9244067.html",
-      "title": "Strażacy dogaszają pożar hali produkcyjno-magazynowej firmy Contimax w Bochni Akcja gaśnicza po pożarze, który wybuchł w nocy z czwartku na piątek w zakładzie firmy przetwórstwa rybnego w Bochni, jest „na ostatniej prostej”, ale potrwa na pewno jeszcze co najmniej najbliższą noc – wynika z informacji przekazanych PAP przez Pawła Opacha z bocheńskiej PSP.",
-      "content_html": "",
-      "date_published": "2026-12-27T00:00:00+01:00"
     }
   ],
   "feed_url": "https://twoj-login.github.io/twoj-repo/bankier-gielda-feed.json"
