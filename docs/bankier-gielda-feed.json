@@ -4,6 +4,13 @@
   "home_page_url": "https://www.bankier.pl/gielda/wiadomosci/",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/inflacja-nie-odpuszcza-kredyty-bija-rekordy-gielda-swietuje-9244978.html",
+      "url": "https://www.bankier.pl/wiadomosc/inflacja-nie-odpuszcza-kredyty-bija-rekordy-gielda-swietuje-9244978.html",
+      "title": "WYKRESY TYGODNIA Inflacja nie odpuszcza, kredyty biją rekordy, giełda świętuje Utrzymująca się inflacja, rekordowy rynek kredytów hipotecznych i udany rok na giełdzie. Oto podsumowanie najważniejszych wydarzeń gospodarczych ostatniego tygodnia 2026 roku.",
+      "content_html": "",
+      "date_published": "2027-01-02T06:00:00+01:00"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/gieldy-w-usa-w-dol-czwarty-dzien-z-rzedu-na-koniec-2026-roku-9244944.html",
       "url": "https://www.bankier.pl/wiadomosc/gieldy-w-usa-w-dol-czwarty-dzien-z-rzedu-na-koniec-2026-roku-9244944.html",
       "title": "Giełdy w USA w dół czwarty dzień z rzędu na koniec 2026 roku Amerykańskie giełdy zakończyły czwartkową, ostatnią w tym roku, sesję na minusach, a indeks S&P 500 zanotował czwartą spadkową sesję z rzędu. W skali całego 2026 roku główne indeksy osiągnęły dodatnie stopy zwrotu, chociaż były one najniższe w ostatnich kilku latach.",
@@ -65,34 +72,6 @@
       "title": "Medicalgorithmics pozyskało 16,8 mln zł od inwestorów z nowej emisji akcji Medicalgorithmics zebrał zapisy na ponad 80 proc. akcji serii R o wartości 16,87 mln zł - podała spółka w komunikacie.",
       "content_html": "",
       "date_published": "2026-12-31T12:15:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/polski-gigant-mediowy-pozywa-wlasciciela-facebooka-chodzi-o-181-mln-zl-9244776.html",
-      "url": "https://www.bankier.pl/wiadomosc/polski-gigant-mediowy-pozywa-wlasciciela-facebooka-chodzi-o-181-mln-zl-9244776.html",
-      "title": "Polski gigant mediowy pozywa właściciela Facebooka. Chodzi o 181 mln zł Spółki zależne Agory: Gazeta.pl, Wyborcza, Eurozet oraz Grupa Radiowa Agory, wniosły do Sądu Okręgowego w Warszawie pozew przeciwko Meta Platforms Ireland oraz Facebook Poland zarzucając im nieuczciwą konkurencję i wnosząc o zapłatę 181,26 mln zł wraz z odsetkami, podała Agora.",
-      "content_html": "",
-      "date_published": "2026-12-31T08:47:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/polska-wyprzedza-europe-w-zapasach-gazu-ale-wyniki-sa-ponizej-sredniej-9244777.html",
-      "url": "https://www.bankier.pl/wiadomosc/polska-wyprzedza-europe-w-zapasach-gazu-ale-wyniki-sa-ponizej-sredniej-9244777.html",
-      "title": "Polska wyprzedza Europę w zapasach gazu, ale wyniki są poniżej średniej Zapasy gazu ziemnego w magazynach UE wynoszą 54,6 proc. wobec średniej 5-letniej na tę porę wynoszącej 71,9 proc. W magazynach znajduje się obecnie 617,71 TWh gazu - wynika z wyliczeń firmy Gas Infrastructure Europe.",
-      "content_html": "",
-      "date_published": "2026-12-31T08:42:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/12-najwazniejszych-wydarzen-w-swiecie-pieniadza-w-2026-roku_67c6dvni-9244722.html",
-      "url": "https://www.bankier.pl/wiadomosc/12-najwazniejszych-wydarzen-w-swiecie-pieniadza-w-2026-roku_67c6dvni-9244722.html",
-      "title": "TYLKO U NAS 12 najważniejszych wydarzeń w świecie pieniądza w 2026 roku To mógł być przełomowy rok w świecie finansów. Jeszcze 12 miesięcy temu system petrodolara balansował na krawędzi upadku. Ważyły się też losy długu suwerennego największych państw Zachodu. Systemowy upadek raz jeszcze udało się odwlec.",
-      "content_html": "",
-      "date_published": "2026-12-31T06:10:00+01:00"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/grupa-azoty-przedluzyla-kontrakty-gazowe-z-orlenem-do-2030-r-9244749.html",
-      "url": "https://www.bankier.pl/wiadomosc/grupa-azoty-przedluzyla-kontrakty-gazowe-z-orlenem-do-2030-r-9244749.html",
-      "title": "Grupa Azoty przedłużyła kontrakty gazowe z Orlenem do 2030 r. Grupa Azoty i jej spółki zależne przedłużyły umowy z Orlenem na dostawy gazu ziemnego do końca 2030 r. Łączna szacowana wartość kontraktów w całym okresie ich obowiązywania wynosi około 25 mld zł netto - podała Grupa Azoty w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-12-31T06:10:00+01:00"
     }
   ],
   "feed_url": "https://twoj-login.github.io/twoj-repo/bankier-gielda-feed.json"
